@@ -1,12 +1,12 @@
 {
   "aiModel": null,
-  "buildId": "9a7d527c-28d8-444e-901c-35b2dde24204",
-  "builtAt": "2026-10-26T13:09:00.294Z",
+  "buildId": "c0b71834-de6b-4d17-8d57-d199af2377d5",
+  "builtAt": "2026-11-11T04:02:05.973Z",
   "generator": {
     "name": "equill-labs-update",
     "version": "1.0.0"
   },
-  "inputsHash": "c995be8666a55cd01b2e988e254424da94ac0c1f319caee226b0464514251335",
+  "inputsHash": "3970412de261718c63e2106663e7a87c9b6bc9fca5d90872a14380bbfd61a96d",
   "projects": [
     {
       "contentHash": "7b09189d22b5270471d2787c8fcb5215244c5545ef7abfdf91c291192e43eda2",
@@ -134,12 +134,12 @@
       "slug": "ollama-structured-output-test"
     },
     {
-      "contentHash": "58225854a35abca403c8321f4f314956d1ab560a96680361ef2790bbcde816f2",
+      "contentHash": "79db231fb136d6d26ac114a66da8bcaf51e88967eac193b46d9eb595f35c79bf",
       "hasOverride": true,
       "slug": "pixel-banner"
     },
     {
-      "contentHash": "c2a8cb8004f01903b7761d10794e3d1a64c1a603f81150211903d61899cb7995",
+      "contentHash": "a7967c451d80ce79c61911310278e8cdae22ac442396f7e7090e29ee6f833038",
       "hasOverride": false,
       "slug": "plan2code"
     },
@@ -209,7 +209,7 @@
       "slug": "shrinkray"
     },
     {
-      "contentHash": "b6edb7bafebe0fdf807b06a6523dca01df2665d4aeeb1856daf9b0b85f2c9bde",
+      "contentHash": "4d7fae30685eeec56483bdbad91337c034753946290a346cdf8ee471d1e74ee4",
       "hasOverride": false,
       "slug": "simple-linkz"
     },
@@ -247,312 +247,312 @@
   "skillVersion": null,
   "sources": [
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/add-block-to-hosts",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/ai-assist-skills",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/ai-skill--git-worktree",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/bedrock-proxy-endpoint",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/bedrock-wrapper",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/bgg-keyboard-select",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/Bivariate",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/Bivariate-test-helper",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/caps-left-right",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/card-generator-sob",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/chunk-match",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/clip-expand",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/clip-to-file",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/clover-quilt-designer",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/cottage-garden",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/down-craft",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/ebook-to-pdf",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/embedding-utils",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/eQuill-Labs",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/extract-topics",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/fast-topic-analysis",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/htmldiff-example",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/indigestion",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/InferIQ",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/jparkerweb",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/k-batch",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/kdm-cards",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/llm-distillery",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/mcp-sqlite",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/node-webkit-example",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/obsidian-bullet-cards",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/obsidian-element-enhancer",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/obsidian-image-from-field",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/ollama-structured-output-test",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/pixel-banner",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/plan2code",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/pptx-in-html-out",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/print-mark",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/ps-win-dir-size",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/punctuation-restore",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/purge-old-directories",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/queue-tha-llama",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/random",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/random-pexels-image",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/ref",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/release-notes",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/replicate-ai-models-for-photoshop-plugin",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/rich-foot",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/scribd-cli",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/semantic-chunking",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/sentence-parse",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/shrinkray",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/simple-linkz",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/SimpleSite-Boilerplate",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/simply-dark",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/splitter-vs-splitter",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/steph-shot",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/summit-ridge-wiki",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/trim-style",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/vector-it",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/wdw-adr-checker",
       "sha": "HEAD"
     },
     {
-      "fetchedAt": "2026-10-26T13:01:16.359Z",
+      "fetchedAt": "2026-11-11T04:00:07.508Z",
       "repo": "https://github.com/jparkerweb/web-augmented-generation",
       "sha": "HEAD"
     }

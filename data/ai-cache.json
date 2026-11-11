@@ -1096,6 +1096,24 @@
     "shortDescription": "An interactive Windows terminal app that downloads public Scribd documents as PDFs from a document ID or pasted URL.",
     "slug": "scribd-cli"
   },
+  "4d7fae30685eeec56483bdbad91337c034753946290a346cdf8ee471d1e74ee4": {
+    "generatedAt": "2026-11-11T04:01:41.622Z",
+    "longDescription": "A self-hosted web application for curating and managing frequently visited links, built with vanilla JavaScript, Node.js, and Tailwind CSS. It offers grid, list, or card layouts, password-hashed authentication with session management, dark/light themes with accent and background color choices, search and filtering, custom colored tags, and drag-and-drop reordering. Links can carry icons from Material Icons, Font Awesome, or custom uploads, with auto-fetched favicons, and the whole collection can be imported and exported as JSON. It is Docker-ready with reverse-proxy BASE_PATH support, PWA install support, rate limiting, and CSRF protection.",
+    "model": "claude-opus-4-6",
+    "quotedSpans": [
+      "A lightweight, self-hosted web application for curating and managing your frequently visited links",
+      "Built with vanilla JavaScript, Node.js, and Tailwind CSS",
+      "Choose between grid, list, or cards layout",
+      "Password-hashed login with session management",
+      "Dark/light mode with 8 accent colors and 20 background colors",
+      "Organize links with custom colored tags and filter by tag",
+      "Backup and restore your links in JSON format",
+      "Built-in BASE_PATH support for serving from subpaths",
+      "Rate limiting and CSRF protection"
+    ],
+    "shortDescription": "A self-hosted web app for curating and managing your frequently visited links.",
+    "slug": "simple-linkz"
+  },
   "4d85a8e45b03b9036090f0d2f11ae6cd20fbd407f5a34ebab46652490a8698a9": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
     "longDescription": "",
@@ -1626,6 +1644,29 @@
     "shortDescription": "Collection of prompts and rules for use within AI agent settings.",
     "slug": "ai-assistant-prompts"
   },
+  "79db231fb136d6d26ac114a66da8bcaf51e88967eac193b46d9eb595f35c79bf": {
+    "generatedAt": "2026-11-11T04:01:41.622Z",
+    "longDescription": "An Obsidian plugin that adds customizable banner images to notes. It can generate banners with AI, browse the Pixel Banner Plus Collection of images and videos, or fetch images by keyword from Pexels, Pixabay, Flickr, and Unsplash, and it also supports local vault images, external `file:///` references, direct URLs, and MP4/MOV video banners. All banner aspects are controlled through Obsidian's note properties, with control over position, transparency, border radius, animation, display mode, and banner icons; a note can also carry just an icon, shown as a compact header. Notes exported with Obsidian's Export to PDF keep their banner at the top of the first page. Workflow features include a visual banner selection modal, command-palette and hotkey integration, quick action icons, and folder-specific default settings. The plugin collects no analytics and contacts outside services only when you set them up.",
+    "model": "claude-opus-5-5",
+    "quotedSpans": [
+      "AI-Generated Banners: Create stunning, custom banners using AI generation",
+      "Browse and use professional banner images and videos from the integrated Pixel Banner Plus Collection",
+      "Connect to Pexels, Pixabay, Flickr, and Unsplash to automatically fetch banner images based on keywords",
+      "Reference images outside your vault using the `file:///` protocol",
+      "Add dynamic MP4 and MOV videos from your vault as animated banners",
+      "Control all banner aspects through Obsidian's `properties` feature",
+      "Choose between display modes (cover, auto, contain)",
+      "Give a note just an icon (emoji, text or image) and it shows as a compact header",
+      "Notes exported with Obsidian's Export to PDF keep their banner at the top of the first page",
+      "Banner Selection Modal: Quick visual picker for local images",
+      "Access all banner functions via command palette and hot keys",
+      "Folder-Specific Settings: Configure default banner behavior per folder",
+      "it contacts the other services below only when you set them up",
+      "It collects no analytics and sends nothing about your notes."
+    ],
+    "shortDescription": "Obsidian plugin that adds customizable banner images to notes, including AI-generated banners and images from Pexels, Pixabay, Flickr, and Unsplash.",
+    "slug": "pixel-banner"
+  },
   "79e7998aaa778972ab57451dabd47404286def032dbae3c95748d1e0bb7f6e00": {
     "generatedAt": "2026-08-22T05:16:31.592Z",
     "longDescription": "Portfolio site for eQuill Labs, a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem. It is built with Astro and TypeScript, styled with Tailwind CSS 4, CSS custom properties, and the Geist and Instrument Serif typefaces. Project content lives in Astro Content Collections as Markdown parsed with gray-matter and remark, kept in sync with live repositories by a GitHub-driven data pipeline that reads the GitHub GraphQL API through @octokit/graphql and the gh CLI. OG images are generated by Satori (HTML to SVG) and resvg (SVG to PNG), search is a static Pagefind index, icons come from Lucide, and the site is hosted on GitHub Pages. Testing covers accessibility via Playwright and axe-core, alongside Lighthouse CI and html-validate.",
@@ -1982,6 +2023,39 @@
     ],
     "shortDescription": "A collection of AI agent skills that automate recurring engineering workflows, installable across multiple AI coding assistants.",
     "slug": "ai-assistant-skills"
+  },
+  "a7967c451d80ce79c61911310278e8cdae22ac442396f7e7090e29ee6f833038": {
+    "generatedAt": "2026-11-11T04:01:41.622Z",
+    "longDescription": "Plan2Code is a spec-driven workflow for AI coding agents that you work through on a page in your browser. The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while the agent does the work. Decisions still land in your repo as plain files: an approved plan becomes phase documents, and the agent builds to them one phase at a time, so the next session, the next agent and the next engineer all start from the same specs. The steps run from an optional Pathfinder through Plan, Document, Implement and Finalize, with cards such as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, Get a PR ready, Write missing tests, Clear out dead code, Changelog and Git always available. The page also carries an Ask tab for quick questions, a private Notebook the agent reads only when you start a workflow from one of its tabs, and a session meter that suggests a fresh session as one grows long. An optional desktop app puts the dashboard and the agent's terminal side by side in one window, and can build a whole spec unattended with the Implementation Loop. The `plan2code` command opens the dashboard directly in Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be added as a custom agent. The workflow installs as Agent Skills through the skills CLI for every agent it supports, including Cursor, GitHub Copilot, Windsurf and Gemini CLI. Version 3.0.6 is MIT licensed.",
+    "model": "claude-opus-5-5",
+    "quotedSpans": [
+      "A spec-driven workflow for AI coding agents.",
+      "You work through Plan2Code on a page in your browser.",
+      "The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while your agent does the work.",
+      "an approved plan becomes phase documents, and the agent builds to them one phase at a time, so the next session, the next agent and the next engineer all start from the same specs",
+      "Pathfinder 🧭 (optional)",
+      "| Plan | Requirements, technical design and your approval",
+      "| Document | The plan becomes a checklist of small tasks",
+      "| Implement | Builds the next phase, task by task",
+      "| Finalize | Checks the work, writes the summary",
+      "| Quick task | Too small for the full process?",
+      "| Codebase X-ray | Explain how and why an area works",
+      "| Get a PR ready | Runs the checks your branch needs",
+      "| Write missing tests | Finds code with no tests",
+      "| Clear out dead code | Finds code nothing uses",
+      "The Ask tab is a chat beside the cards",
+      "The **Notebook** in the top bar is a private pad of your own for the folder, in Markdown with pictures, that the agent reads only when you start a workflow from one of its tabs",
+      "The session meter in the top bar turns from green to red as a session grows long and suggests a fresh one.",
+      "The installer also offers the **Plan2Code desktop app**: one window with the dashboard and your agent's terminal side by side",
+      "The app can also build a whole spec unattended with the Implementation Loop",
+      "the `plan2code` command and the desktop app open the dashboard directly in Claude Code, Devin and Codex",
+      "GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI come as starter templates, and you can add any other agent CLI as a custom agent",
+      "builds the workflow as Agent Skills",
+      "every agent it supports, including Claude Code · Cursor · GitHub Copilot · Windsurf",
+      "Version 3.0.6 · MIT"
+    ],
+    "shortDescription": "A spec-driven workflow for AI coding agents, worked through on a browser dashboard where every step is a card.",
+    "slug": "plan2code"
   },
   "a7d905c9be9a28e76bdfbafc38f9a0be340d315b0931bbc9613a3baa67a33c5e": {
     "generatedAt": "2026-06-03T22:30:00.000Z",

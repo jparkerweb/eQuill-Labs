@@ -49,6 +49,6 @@ lastCommit: '2026-04-17T15:21:16Z'
 _source:
   repo: 'https://github.com/jparkerweb/trim-style'
   sha: HEAD
-  fetchedAt: '2026-10-26T13:01:16.359Z'
+  fetchedAt: '2026-11-11T04:00:07.508Z'
 ---
 A web app for extracting only the essential styles from raw style properties copied out of browser dev tools. After copying an element’s CSS from Chrome dev tools, pasting it into trim-style returns clean, consistently formatted CSS properties. It removes unnecessary class wrappers, handles CSS variables, and preserves hex colors and complex values, with one-click copy to clipboard and an instant page reload to clear the input. The page also features a floating triangles animation in the background.
