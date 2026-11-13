@@ -57,7 +57,7 @@ links:
   repo: 'https://github.com/jparkerweb/llm-distillery'
   homepage: 'https://www.npmjs.com/package/llm-distillery'
 featured: true
-sortOrder: 6
+sortOrder: 7
 status: active
 lastCommit: '2026-05-12T04:36:00Z'
 _source:

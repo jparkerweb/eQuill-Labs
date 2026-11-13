@@ -55,7 +55,7 @@ links:
   repo: 'https://github.com/jparkerweb/pixel-banner'
   homepage: 'https://www.equilllabs.com/projects/pixel-banner.html'
 featured: true
-sortOrder: 4
+sortOrder: 6
 status: active
 lastCommit: '2026-11-05T00:59:28Z'
 _source:

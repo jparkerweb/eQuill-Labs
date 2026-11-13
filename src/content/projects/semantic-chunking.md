@@ -55,7 +55,7 @@ links:
   demo: 'https://semantic-chunking.equilllabs.com/'
   homepage: 'https://www.npmjs.com/package/semantic-chunking'
 featured: true
-sortOrder: 0
+sortOrder: 2
 status: active
 lastCommit: '2026-08-14T21:04:53Z'
 _source:

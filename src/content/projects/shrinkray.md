@@ -52,7 +52,7 @@ links:
   repo: 'https://github.com/jparkerweb/shrinkray'
   homepage: 'https://jparkerweb.github.io/shrinkray/'
 featured: true
-sortOrder: 2
+sortOrder: 4
 status: active
 lastCommit: '2026-09-04T19:47:08Z'
 _source:

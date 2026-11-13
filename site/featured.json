@@ -1,13 +1,13 @@
 {
   "featured": [
+    "plan2code",
+    "ai-assist-skills",
     "semantic-chunking",
     "embedding-utils",
     "shrinkray",
-    "ai-assist-skills",
-    "pixel-banner",
     "mcp-sqlite",
-    "llm-distillery",
-    "fast-topic-analysis"
+    "pixel-banner",
+    "llm-distillery"
   ],
   "pinned": [],
   "hidden": [

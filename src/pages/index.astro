@@ -15,11 +15,14 @@ const personSameAs = [
 
 const all = await getCollection('projects');
 const visible = all.filter((e) => e.data.status !== 'hidden');
-// Featured set, most recently updated first (same ordering as /projects).
+// Featured set, in the order listed in site/featured.json (curate.ts turns list
+// position into sortOrder). Topic-featured repos sort after the listed ones,
+// then most recently updated first. /projects keeps its own recency sort.
 const featured = visible
   .filter((e) => e.data.featured)
   .sort(
     (a, b) =>
+      a.data.sortOrder - b.data.sortOrder ||
       new Date(b.data.lastCommit ?? 0).getTime() - new Date(a.data.lastCommit ?? 0).getTime(),
   );
 

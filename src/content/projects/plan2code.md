@@ -58,8 +58,8 @@ stars: 1
 links:
   repo: 'https://github.com/jparkerweb/plan2code'
   homepage: 'https://plan2code.jparkerweb.com/'
-featured: false
-sortOrder: 999
+featured: true
+sortOrder: 0
 status: active
 lastCommit: '2026-11-10T22:26:42Z'
 _source:

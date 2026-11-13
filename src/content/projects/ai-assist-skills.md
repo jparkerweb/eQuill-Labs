@@ -44,7 +44,7 @@ stars: 90
 links:
   repo: 'https://github.com/jparkerweb/ai-assist-skills'
 featured: true
-sortOrder: 3
+sortOrder: 1
 status: active
 lastCommit: '2026-08-22T17:35:14Z'
 _source:

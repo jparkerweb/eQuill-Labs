@@ -46,8 +46,8 @@ stars: 8
 links:
   repo: 'https://github.com/jparkerweb/fast-topic-analysis'
   homepage: 'https://www.equilllabs.com/projects/fast-topic-analysis'
-featured: true
-sortOrder: 7
+featured: false
+sortOrder: 999
 status: active
 lastCommit: '2026-05-27T18:13:06Z'
 _source:

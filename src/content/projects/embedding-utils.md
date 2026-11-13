@@ -51,7 +51,7 @@ links:
   repo: 'https://github.com/jparkerweb/embedding-utils'
   homepage: 'https://www.npmjs.com/package/embedding-utils'
 featured: true
-sortOrder: 1
+sortOrder: 3
 status: active
 lastCommit: '2026-08-14T20:35:30Z'
 _source:
