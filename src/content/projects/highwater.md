@@ -54,7 +54,7 @@ lastCommit: '2026-12-21T20:28:24Z'
 _source:
   repo: 'https://github.com/jparkerweb/highwater'
   sha: HEAD
-  fetchedAt: '2026-12-21T21:15:46.602Z'
+  fetchedAt: '2026-12-21T21:24:25.825Z'
 ---
 Highwater is a native desktop app and a terminal command, written in Rust, that shows how much of your Claude, OpenAI, Gemini and Devin allowance is left and whether it will last until it renews. It reads the tools you're already signed in to, with no account, API key or telemetry, draws each allowance against even pace, and carries your pace forward to name the day you'd run out. It tracks the weekly or monthly allowance, the 5-hour session, a model's own cap and reset credits about to expire, and breaks token use down by project, model, effort and subagent, with an estimated cost at public API rates for Claude models. Small monitor windows stay on top, and themes are TOML files that reload while the app runs. The companion `tide` command gives the same numbers as text, JSON or a status line, can hold a long job until no limit or outage is in the way, and runs as a read-only MCP server over stdio so an agent can check before it starts. It is developed and tested on Windows 11; macOS and Linux compile from the same code but have not been run yet, and the Gemini reader has not been tried against a live account.
 

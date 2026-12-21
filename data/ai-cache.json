@@ -116,6 +116,25 @@
     "shortDescription": "An LLM evaluation framework that uses Judge LLMs to assess and rate the answers of other LLMs.",
     "slug": "inferiq"
   },
+  "059398ffa3cb2e2a6c93abe700fee79ac1cceadf7fe7a47a309612c69ba67e6c": {
+    "generatedAt": "2026-10-06T01:56:41.353Z",
+    "longDescription": "Portfolio site for eQuill Labs, a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem. It is built with Astro 6, Tailwind CSS 4, and a GitHub-driven data pipeline that keeps project content in sync with live repositories, reading the GitHub GraphQL API through `@octokit/graphql` and the `gh` CLI. Project content lives in Astro Content Collections as Markdown processed with gray-matter and remark. OG images are rendered with Satori and resvg, search is a static Pagefind index, and icons come from Lucide. Testing covers accessibility with Playwright and axe-core, alongside Lighthouse CI and html-validate, and the site is hosted on GitHub Pages.",
+    "model": "claude-opus-5-5",
+    "quotedSpans": [
+      "Portfolio site for [eQuill Labs](https://www.equilllabs.com)",
+      "a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem.",
+      "Built with **Astro 6**, **Tailwind CSS 4**, and a GitHub-driven data pipeline that keeps project content in sync with live repositories.",
+      "Data | GitHub GraphQL API via `@octokit/graphql`, `gh` CLI",
+      "Content | Astro Content Collections, Markdown, gray-matter, remark",
+      "OG Images | Satori (HTML to SVG) + resvg (SVG to PNG)",
+      "Search | Pagefind (static search index)",
+      "Icons | Lucide",
+      "Testing | Playwright + axe-core (a11y), Lighthouse CI, html-validate",
+      "Hosting | GitHub Pages"
+    ],
+    "shortDescription": "Portfolio site for eQuill Labs, a catalog of open-source projects by Justin Parker.",
+    "slug": "equill-labs"
+  },
   "0629bbca50ff719d3ea80c79cf709100e7672fdf337dfb65c8c3498826919b86": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
     "longDescription": "Reduces the size of text based on token count without losing the essence of the content. Uses the semantic-chunking library to split text into manageable chunks that are then summarized. Allows fine-tuning of parameters like target token size, API base URL, and chunking thresholds.",
@@ -1076,6 +1095,43 @@
     ],
     "shortDescription": "A tool for analyzing text against predefined topics using average weight embeddings and cosine similarity.",
     "slug": "fast-topic-analysis"
+  },
+  "49816412f296b15d6682918fd7818422a0b4c2eff575b6617daf56f0406cbaaf": {
+    "generatedAt": "2026-12-21T21:24:33.695Z",
+    "longDescription": "Plan2Code is a spec-driven workflow for AI coding agents that you work through on a page in your browser. The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while the agent does the work. An approved plan becomes phase documents, and the agent builds to them one phase at a time; the specs are plain files in your repo, so the next session, agent and engineer start from the same plan. The steps run from an optional Pathfinder through Plan, Document, Implement and Finalize, alongside cards such as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, PR Prep, Write missing tests, Clear out dead code, Update dependencies, Prototype a screen, Changelog and Git. The page also has an Ask tab for quick questions, a private Notebook, a session meter that suggests a fresh session as one grows long, and forty-eight built-in themes, with a Themes card for making your own. A desktop app for Windows, macOS and Linux puts the dashboard and the agent's terminal side by side, and the Loop builds every remaining phase of a spec with one fresh agent per phase. The `plan2code` command opens the dashboard directly in Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be added as a custom agent. Version 3.4.4 is Apache 2.0 licensed.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "Plan2Code is a spec-driven workflow for AI coding agents. You work through it on a page in your browser",
+      "the dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while your agent does the work",
+      "An approved plan becomes phase documents, and the agent builds to them one phase at a time",
+      "Plain files in your repo",
+      "so the next session, agent and engineer start from the same plan",
+      "optional · for an idea too big or unclear to plan",
+      "Quick task: a small change",
+      "Review: a second opinion",
+      "Handoff: pack this conversation",
+      "Codebase X-ray: explain",
+      "Diagnose a bug: find the cause",
+      "PR Prep: run the checks",
+      "Write missing tests: find untested code",
+      "Clear out dead code: find what nothing uses",
+      "Update dependencies: label each update",
+      "Prototype a screen: several versions",
+      "Changelog: check the CHANGELOG version",
+      "Git: branches, pull, push and commits",
+      "Ask a quick question any time",
+      "is a private pad of your own",
+      "as a session grows long and suggests a fresh one",
+      "Forty-eight come built in",
+      "makes a theme from plain words",
+      "A desktop window with the dashboard and your agent's terminal side by side, for Windows, macOS and Linux",
+      "It builds every remaining phase of a spec, one fresh agent per phase",
+      "open the dashboard directly in Claude Code, Devin and Codex",
+      "GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI come as starter templates, and you can add any other agent CLI as a custom agent",
+      "Version 3.4.4 · Apache 2.0"
+    ],
+    "shortDescription": "A spec-driven workflow for AI coding agents, with a browser dashboard where every step is a card and a desktop app.",
+    "slug": "plan2code"
   },
   "4d5ee8e3d9f7e909faa2250fb7f0b8596bd1962a914cfc8320ea2af89bedc426": {
     "generatedAt": "2026-06-06T19:23:48.035Z",

@@ -28,7 +28,7 @@ description:
     Pi and Cursor CLI, and any other agent CLI can be added as a custom agent.
     Version 3.4.4 is Apache 2.0 licensed.
 banner:
-  src: 'https://img.shields.io/github/v/release/jparkerweb/plan2code'
+  src: 'https://raw.githubusercontent.com/jparkerweb/plan2code/main/docs/banner.jpg'
   alt: plan2code banner
   source: repo
 topics:
@@ -60,11 +60,11 @@ links:
 featured: true
 sortOrder: 1
 status: active
-lastCommit: '2026-12-20T21:18:00Z'
+lastCommit: '2026-12-21T21:23:36Z'
 _source:
   repo: 'https://github.com/jparkerweb/plan2code'
   sha: HEAD
-  fetchedAt: '2026-12-21T21:15:46.602Z'
+  fetchedAt: '2026-12-21T21:24:25.825Z'
 ---
 Plan2Code is a spec-driven workflow for AI coding agents that you work through on a page in your browser. The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while the agent does the work. An approved plan becomes phase documents, and the agent builds to them one phase at a time; the specs are plain files in your repo, so the next session, agent and engineer start from the same plan. The steps run from an optional Pathfinder through Plan, Document, Implement and Finalize, alongside cards such as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, PR Prep, Write missing tests, Clear out dead code, Update dependencies, Prototype a screen, Changelog and Git. The page also has an Ask tab for quick questions, a private Notebook, a session meter that suggests a fresh session as one grows long, and forty-eight built-in themes, with a Themes card for making your own. A desktop app for Windows, macOS and Linux puts the dashboard and the agent's terminal side by side, and the Loop builds every remaining phase of a spec with one fresh agent per phase. The `plan2code` command opens the dashboard directly in Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be added as a custom agent. Version 3.4.4 is Apache 2.0 licensed.
 

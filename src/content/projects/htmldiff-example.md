@@ -37,6 +37,6 @@ lastCommit: '2026-04-17T15:12:14Z'
 _source:
   repo: 'https://github.com/jparkerweb/htmldiff-example'
   sha: HEAD
-  fetchedAt: '2026-12-21T21:15:46.602Z'
+  fetchedAt: '2026-12-21T21:24:25.825Z'
 ---
 An example project that demonstrates `htmldiff.js` running in the browser, with a hosted demo page.
