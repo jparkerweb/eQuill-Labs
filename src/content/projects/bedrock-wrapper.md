@@ -57,7 +57,7 @@ lastCommit: '2026-12-02T18:58:59Z'
 _source:
   repo: 'https://github.com/jparkerweb/bedrock-wrapper'
   sha: HEAD
-  fetchedAt: '2026-12-21T21:07:32.083Z'
+  fetchedAt: '2026-12-21T21:15:46.602Z'
 ---
 Bedrock Wrapper is an npm package that simplifies the integration of existing OpenAI-compatible API objects with AWS Bedrock's serverless inference LLMs. It takes an `awsCreds` object and an OpenAI chat completions object, with messages in OpenAI's role/content format, and returns either a streamed or an unstreamed response. Requests use the Invoke API by default and can switch to Bedrock's Converse API with `useConverseAPI: true`; models that only support Converse use it automatically. The supported model list covers Claude, Nova, GPT, Mistral, Qwen, DeepSeek, Gemma, Kimi, Grok and others, and can be read programmatically with `listBedrockWrapperSupportedModels`. It also handles thinking models with optional reasoning output, base64 or URL image input on models with image support, stop sequences, and model-specific parameter restrictions. The companion Bedrock Proxy Endpoint project spins up a custom OpenAI server endpoint using the standard `baseUrl` and `apiKey` params.
 

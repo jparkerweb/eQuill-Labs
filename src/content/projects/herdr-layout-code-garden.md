@@ -30,7 +30,8 @@ topics:
   - coding-agents
   - herdr
   - pixel-art
-category: app
+  - equill-plugin
+category: plugin
 theme: agents
 primaryLanguage: JavaScript
 languages:
@@ -45,7 +46,7 @@ languages:
 stars: 9
 links:
   repo: 'https://github.com/jparkerweb/herdr-layout--code-garden'
-  homepage: 'herdr, pixel-art and coding-agents. Only herdr-layout'
+  homepage: 'https://herdr.dev/layouts/jparkerweb/herdr-layout--code-garden/'
 featured: false
 sortOrder: 991
 status: active
@@ -53,7 +54,7 @@ lastCommit: '2026-11-25T19:39:32Z'
 _source:
   repo: 'https://github.com/jparkerweb/herdr-layout--code-garden'
   sha: HEAD
-  fetchedAt: '2026-12-21T21:07:32.083Z'
+  fetchedAt: '2026-12-21T21:15:46.602Z'
 ---
 Code Garden is a layout for Herdr that turns every coding agent into a potted house plant with a face. Each plant sways while its agent works, droops and asks for water when it needs you, blooms when it's done, and dozes off when it's idle, and it grows from Seedling to Full grown as the agent's total working time adds up. There are 16 plants to choose from, picked from a badge in the pane header, with defaults such as a sunflower for Claude and a cactus for Codex. A watering can button jumps straight to agents that need you, a pixel sky follows the time of day, and 70 little garden scenes play under the title. Terminals, tabs, splits, keys, and the Files and Changes panels work as in Herdr's default layout. Plants are ASCII pixel maps, and scenes, sky and colors can also be edited. It was built and tested on Herdr 0.1.17, and nothing reaches the network.
 

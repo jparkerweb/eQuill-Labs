@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T21:07:32.083Z",
+  "fetchedAt": "2026-12-21T21:15:46.602Z",
   "profile": {
     "avatarUrl": "https://avatars.githubusercontent.com/u/3073864?u=48639f7b86f8df7c3b23c7e4b0edf27a3ca22fdb&v=4",
     "bio": "🤖 AI Enthusiast & Engineer  ⋅ \r\n🎨 Front End Engineer & Manger  ⋅ \r\n🎲 Avid Board Gamer  ⋅ \r\n😇 Husband / Father / Christian",
@@ -8,6 +8,83 @@
     "url": "https://github.com/jparkerweb"
   },
   "repos": [
+    {
+      "createdAt": "2024-11-16T21:22:07Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "description": "🖋️ eQuill Labs website and digital assets",
+      "forkCount": 0,
+      "homepageUrl": "https://www.equilllabs.com/",
+      "isArchived": false,
+      "isFork": false,
+      "issues": {
+        "totalCount": 0
+      },
+      "languages": {
+        "edges": [
+          {
+            "node": {
+              "name": "JavaScript"
+            },
+            "size": 820
+          },
+          {
+            "node": {
+              "name": "CSS"
+            },
+            "size": 4099
+          },
+          {
+            "node": {
+              "name": "HTML"
+            },
+            "size": 9096932
+          },
+          {
+            "node": {
+              "name": "Go Template"
+            },
+            "size": 166
+          },
+          {
+            "node": {
+              "name": "TypeScript"
+            },
+            "size": 60410
+          },
+          {
+            "node": {
+              "name": "Astro"
+            },
+            "size": 109767
+          }
+        ],
+        "totalSize": 9272194
+      },
+      "licenseInfo": null,
+      "name": "eQuill-Labs",
+      "primaryLanguage": {
+        "color": "#e34c26",
+        "name": "HTML"
+      },
+      "pushedAt": "2026-12-21T21:11:59Z",
+      "readme": {
+        "text": "# eQuill Labs\n\nPortfolio site for [eQuill Labs](https://www.equilllabs.com) — a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem.\n\nBuilt with **Astro 6**, **Tailwind CSS 4**, and a GitHub-driven data pipeline that keeps project content in sync with live repositories.\n\nDiscord: https://discord.gg/sp8AQQhMJ7\n\n---\n\n## Tech Stack\n\n| Layer | Tools |\n|-------|-------|\n| Framework | Astro 6, TypeScript |\n| Styling | Tailwind CSS 4, CSS custom properties, Geist + Instrument Serif fonts |\n| Content | Astro Content Collections, Markdown, gray-matter, remark |\n| Data | GitHub GraphQL API via `@octokit/graphql`, `gh` CLI |\n| OG Images | Satori (HTML to SVG) + resvg (SVG to PNG) |\n| Search | Pagefind (static search index) |\n| Icons | Lucide |\n| Testing | Playwright + axe-core (a11y), Lighthouse CI, html-validate |\n| Hosting | GitHub Pages |\n\n## Project Structure\n\n```\nsrc/\n├── components/\n│   ├── brand/          # Logo, wordmark, slash glyph\n│   ├── hero/           # Homepage hero (LivingIndex)\n│   ├── layout/         # Header, footer, theme toggle\n│   ├── projects/       # ProjectCard, ProjectGrid, filters, fallback art\n│   └── seo/            # Meta tags, JSON-LD structured data\n├── content/\n│   ├── projects/       # Markdown files for each project (auto-generated)\n│   └── pages/          # Static page content (about)\n├── layouts/            # BaseLayout, ProjectLayout\n├── lib/                # Utilities (OG rendering, README parsing, animations)\n├── pages/              # File-based routing\n│   ├── index.astro\n│   ├── about.astro\n│   ├── 404.astro\n│   ├── projects/       # Listing + dynamic [slug] detail pages\n│   └── og/             # Dynamic OG image endpoints\n└── styles/             # Global CSS, design tokens, dark/light themes\n\nscripts/                # Data pipeline (fetch, curate, render, blurbs)\ndata/                   # GitHub snapshot, build manifest, AI cache\nsite/                   # Curation config (featured.json)\ndocs/                   # Production build output (GitHub Pages)\npublic/                 # Static assets (brand, favicons, project images)\ntests/                  # E2E accessibility tests\n```\n\n## Getting Started\n\n**Requirements:** Node.js >= 20\n\n```bash\n# Install dependencies\nnpm ci\n\n# Start dev server\nnpm run dev\n\n# Build for production\nnpm run build\n\n# Preview production build\nnpm run preview\n```\n\n## Data Pipeline\n\nProject content is pulled from GitHub and rendered into Astro content collections. The pipeline requires the `gh` CLI authenticated with repo scope (`gh auth login -s repo`).\n\n```bash\n# Fetch repos from GitHub → data/github-snapshot.json\nnpm run refresh:fetch\n\n# Render snapshot into content markdown → src/content/projects/*.md\nnpm run refresh:render\n\n# Run both steps\nnpm run refresh:all\n```\n\n**Flow:**\n1. `refresh:fetch` queries the GitHub GraphQL API for all public repos\n2. `refresh:render` reads the snapshot + `site/featured.json` curation config, then generates markdown files with full frontmatter (stars, languages, topics, links, etc.)\n3. `astro build` compiles the site to `docs/`\n4. Pagefind indexes the output for client-side search\n\n### README Conventions\n\nWhen rendering project content, the pipeline scrapes each repo's README for extra metadata via `src/lib/readme-parse.ts`. Authoring your repo README with these conventions lets the generator pick things up automatically:\n\n| Signal | How to mark it in the README | Where it shows up |\n|--------|------------------------------|-------------------|\n| Hero banner | First `<img>` or `![alt](…)` whose alt contains `banner` (falls back to first image) | Card banner + project page hero |\n| Banner framing | A `data=\"…\"` attribute on that same `<img>`, holding CSS declarations | Applied as an inline `style` on the card and project-page banner `<img>` |\n| Tagline | First paragraph after the H1 | Card tagline + project page subtitle |\n| Features | Bulleted list under a heading matching `features` / `why` / `highlights` | (reserved for future use) |\n| Demo link | Any `<a>` tag with `data-tag=\"demo\"` , e.g. `<a href=\"https://semantic-chunking.equilllabs.com/\" data-tag=\"demo\">semantic-chunking.equilllabs.com</a>` | \"Demo\" link on the project page sidebar, rendered above the Repository link |\n| Install snippet | First fenced code block whose first line starts with `npm` / `pnpm` / `yarn` / `bun` / `npx` | (reserved for future use) |\n\n#### Framing the banner with `data=\"…\"`\n\nA banner that looks right at full width in a README is often cropped badly by the card, which renders it in a short fixed-height box with `object-fit: cover`. To steer that crop from the repo itself, put CSS declarations in a `data` attribute on the banner `<img>`:\n\n```html\n<img\n  src=\"https://raw.githubusercontent.com/jparkerweb/cottage-garden/refs/heads/main/cottage-garden.jpg\"\n  alt=\"banner\"\n  data=\"object-position:bottom;\"\n  style=\"max-height:400px\">\n```\n\n`refresh:render` stores that value as `banner.style` in the project's frontmatter, and `ProjectCard.astro` / `ProjectLayout.astro` apply it as an inline `style` on the banner `<img>`, layering over the component's own CSS. The example above keeps the bottom of the image in frame instead of the default centered crop.\n\nNotes:\n\n- Only the `data` attribute is read. The `style` attribute on the README `<img>` is ignored (it governs how the image renders on GitHub, which is a different box).\n- Values are sanitized before use: only well-formed `prop: value` declarations survive, and anything containing markup characters, braces, or `url(...)` is dropped. The result is capped at 300 characters.\n- `object-position`, `object-fit`, `transform`, and `filter` are the useful ones in practice. The banner box sizing itself stays under the site's control.\n- Relative image paths (`docs/banner.png`) are resolved to `raw.githubusercontent.com` on the repo's default branch, so a banner does not need an absolute URL in the README.\n\nThe `data-tag=\"demo\"` attribute is the canonical, explicit marker for a live demo URL — it takes priority over the older heuristic that matched link text/URLs containing `demo`, `live`, `playground`, or `try it`. Prefer the attribute in new READMEs so the intent is unambiguous.\n\n### Project Categories (GitHub Topics → Type)\n\nEvery project on the site is tagged with a **category** (shown as the \"Type\" filter on the projects page and as `data-type` on each card). The category is **auto-derived** from the repo's GitHub topics and homepage URL during `npm run refresh:render`, by `deriveCategory()` in [`scripts/curate.ts`](scripts/curate.ts).\n\n**The 7 categories:**\n\n| Category | What it means | Examples |\n|----------|---------------|----------|\n| `library` | Reusable package / importable code (npm, etc.) | `semantic-chunking`, `chunk-match`, `down-craft` |\n| `plugin` | Extension to a host app (Obsidian, browser, etc.) | `pixel-banner`, `rich-foot` |\n| `cli` | Command-line tool or shell script | `ps-win-dir-size`, `add-block-to-hosts` |\n| `service` | Deployable server, API, proxy, MCP server, container | `mcp-sqlite`, `bedrock-proxy-endpoint` |\n| `utility` | General-purpose helper tool that doesn't fit the shapes above | *(tag with `util`, `utility`, or `tool`)* |\n| `app` | Standalone application with a live site/demo | `shrinkray`, `web-augmented-generation` |\n| `demo` | Example / experiment / learning project (the default) | `htmldiff-example`, `ollama-structured-output-test` |\n\n#### How to control a project's category\n\nThe derivation checks rules in priority order — the **first rule that matches wins**. Use these by adding the corresponding **GitHub topics** to your repo (Settings → About → Topics) or by setting its **homepage URL**.\n\n1. **Explicit override (always wins)** — add one of these topics to force a category:\n   - `equill-library` · `equill-plugin` · `equill-cli` · `equill-service` · `equill-utility` · `equill-app` · `equill-demo`\n\n2. **Service** — any of: `mcp`, `mcp-server`, `api`, `proxy`, `endpoint`, `serverless`, or homepage on `hub.docker.com`\n\n3. **Plugin** — any of: `obsidian-plugin`, `obsidian`, `plugin`, `browser-extension`\n\n4. **Library** — any of: `npm`, `npm-package`, `library`, or homepage on `npmjs.com/package/…`\n\n5. **CLI** — any of: `cli`, `powershell`, `bash-script`, `shell-script`\n\n6. **Utility** — any of: `util`, `utility`, `tool`\n\n7. **App** — repo name ends in `-app`, OR a non-npm / non-dockerhub homepage URL is set\n\n8. **Demo** — the fallback when nothing else matches\n\n#### Tips\n\n- **Adding `equill-<category>` is the safest way to lock in a category** regardless of other topics. Use it when the automatic rules pick the wrong bucket.\n- Topic order doesn't matter — matching is set-based.\n- Topics are case-insensitive on our side, but GitHub stores them lowercase.\n- After changing topics on GitHub, run `npm run refresh:all` to re-pull the snapshot and regenerate the markdown.\n- **Want a new category?** Edit the `deriveCategory()` function in `scripts/curate.ts`, then update the three enum locations: `scripts/render-content.ts`, `src/content.config.ts`, and the `TYPES` array in `src/components/projects/ProjectFilters.astro`.\n\n### Curation\n\n`site/featured.json` controls which projects are featured, hidden, or reordered:\n\n```json\n{\n  \"featured\": [\"pixel-banner\", \"semantic-chunking\", \"mcp-sqlite\"],\n  \"hidden\": [\"dotfiles*\", \"*-personal\"],\n  \"hideTopics\": [\"not-portfolio\", \"private-project\"],\n  \"order\": { \"semantic-chunking\": 1 }\n}\n```\n\n## Scripts\n\n| Script | Description |\n|--------|-------------|\n| `npm run dev` | Astro dev server with hot reload |\n| `npm run build` | Production build + Pagefind indexing |\n| `npm run preview` | Serve production build locally |\n| `npm run check` | Type-check Astro files |\n| `npm run format` | Format code with Prettier |\n| `npm run refresh:fetch` | Fetch GitHub data |\n| `npm run refresh:render` | Generate content from snapshot |\n| `npm run refresh:all` | Fetch + render |\n| `npm run validate:html` | Validate build output HTML |\n| `npm run test:a11y` | Accessibility tests (Playwright + axe-core) |\n| `npm run test:lighthouse` | Lighthouse CI performance audit |\n\n## Pages\n\n- **Home** (`/`) — Featured projects grid, hero section, about teaser\n- **Projects** (`/projects/`) — Full catalog with search and filtering\n- **Project Detail** (`/projects/[slug]/`) — Banner, metadata, README content, sidebar links\n- **About** (`/about/`) — Bio, focus areas, timeline\n- **OG Images** (`/og/[slug].png`) — Dynamically rendered social preview images\n\n## Analytics\n\nThe site uses self-hosted **[Umami](https://umami.is/)** (cookieless, GDPR-friendly) at `https://umami.jparkerweb.com`. The tracker snippet lives in `src/layouts/BaseLayout.astro` and only fires on the production domains, so dev and preview traffic isn't counted. Every page inherits tracking automatically through `BaseLayout`. See [`AGENTS.md → Analytics`](./AGENTS.md#analytics) for the website ID, custom-event API, and operational notes.\n\n## Theming\n\nDark theme is the default. Light theme is available via toggle. Design tokens live in `src/styles/tokens.css` with theme overrides in `src/styles/themes/`.\n\n## Deployment\n\nThe site deploys to GitHub Pages from the `docs/` directory. The custom domain `www.equilllabs.com` is configured via `public/CNAME`.\n\n```bash\nnpm run build    # outputs to docs/\ngit add docs/\ngit commit -m \"build: update site\"\ngit push\n```\n"
+      },
+      "repositoryTopics": {
+        "nodes": [
+          {
+            "topic": {
+              "name": "not-portfolio"
+            }
+          }
+        ]
+      },
+      "stargazerCount": 0,
+      "updatedAt": "2026-11-11T19:56:13Z",
+      "url": "https://github.com/jparkerweb/eQuill-Labs"
+    },
     {
       "createdAt": "2026-12-21T19:30:12Z",
       "defaultBranchRef": {
@@ -51,10 +128,31 @@
         "text": "# Highwater\n\n<img src=\"https://github.com/jparkerweb/highwater/blob/main/banner.jpg?raw=true\" alt=\"banner\" style=\"max-height:350px;\">\n\n**See how much of your Claude, OpenAI, Gemini and Devin allowance is left, and whether it will last until it renews.**\n\nHighwater is a native desktop app and a terminal command, written in Rust. It reads the tools you're\nalready signed in to, works out your pace, and names the day you'd run out. No account, no API key, no\ntelemetry, no Electron.\n\n[Features](#features) · [Install](#install) · [The `tide` command](#the-tide-command) · [How it works](#how-it-works) · [Themes](#themes) · [Privacy](#privacy) · [Development](#development)\n\n![Four account cards, each with the percentage left, a chart of the week and a forecast, above a timeline of renewals](docs/img/now-tide-table.webp)\n\n<sub>Shown with the built-in sample data. Try it yourself with `highwater --sample`.</sub>\n\n## Features\n\n- **Pace, not only a percentage.** 31% left means something different on Tuesday than on Friday. Each card draws your allowance against even pace and says which side of the line you're on.\n- **A forecast.** Your pace is carried forward to renewal. If it reaches zero first, you get the day, and one alert while there's still time to ease off.\n- **Every limit that can stop you.** The weekly or monthly allowance, the 5-hour session, a model's own cap, and reset credits about to expire.\n- **Where the tokens went.** Zoom from 63 days to 20 minutes, then break it down by project, model, effort and subagent. Git worktrees are folded into the repository they came from.\n- **What it would have cost.** An estimate at public API rates, for Claude models. You can add rates for others.\n- **Monitors.** Small windows that stay on top. Drag two together and they join and move as one.\n- **For scripts and agents.** The same numbers as text, JSON, a status line, a blocking `wait`, or an MCP tool.\n- **Themes as text files.** Five are built in, and edits reload while the app runs.\n\n<table>\n  <tr>\n    <td width=\"62%\"><img src=\"docs/img/details-tide-table.webp\" alt=\"Details: allowance lines over token bars, with a table of projects\"></td>\n    <td><img src=\"docs/img/monitor2-tide-table.webp\" alt=\"A monitor listing the projects behind the last 24 hours\"></td>\n  </tr>\n  <tr>\n    <td>Allowance and tokens on one chart. Drag to zoom.</td>\n    <td>A monitor, opened up.</td>\n  </tr>\n</table>\n\n### Status\n\n| | |\n|---|---|\n| Windows 11 | Developed and tested here |\n| macOS, Linux | Compile from the same code, not yet run. Reports are very welcome |\n| Claude Code, Codex, Devin CLI | Tested with live accounts |\n| Gemini, through Antigravity (`agy`) | Written, but not yet tried against a live account |\n\n## Install\n\nDownload the file for your system from the [latest release](https://github.com/jparkerweb/highwater/releases/latest),\nunpack it, and run `highwater`. There's no installer. Or build it:\n\n```sh\ncargo build --release\n```\n\nYou need Rust 1.92 or newer and a C compiler (SQLite is compiled in). That makes two programs in\n`target/release`. Keep them in the same folder:\n\n| | |\n|---|---|\n| `highwater` | The app: window, tray icon, monitors, alerts |\n| `tide` | The terminal companion |\n\nHighwater finds your tools by itself. Extra accounts in folders such as `~/.claude-work` or\n`~/.codex-personal` are picked up too, and you can add any other folder in Settings.\n\n**Updating.** Once a day the app asks GitHub whether a newer version is out, and shows a button at the top\nof the window that opens its page. It doesn't replace itself: quit Highwater from its tray menu, then put the\nnew `highwater` and `tide` over the old ones. Settings and history are kept in another folder, so they stay.\n\n## The `tide` command\n\n```console\n$ tide\n🟦🟦🟦🟦⬛ Claude: 74% left, renews in 31h\n   at this pace about 69% is spare at renewal\n🟨🟨⬛⬛⬛ OpenAI: 31% left, renews in 3d\n   at this pace you'll run out on Wednesday\n```\n\n| Command | What it does |\n|---|---|\n| `tide` | Every account, with pace and forecast |\n| `tide --json` | The same, for scripts |\n| `tide statusline` | One short line for Claude Code, tmux or a prompt |\n| `tide wait` | Holds until no limit or outage is in the way, then exits |\n| `tide wait --json` | Answers at once: exit code 0 when clear, 1 when blocked |\n| `tide mcp` | A read-only MCP server over stdio |\n\nAdd `--refresh` to `tide` to ask the tools now rather than use the app's last reading, and\n`--account <name>` to `tide` or `tide wait` to look at one account.\n\n**Hold a long job until there's room:**\n\n```sh\ntide wait --account claude && ./run-the-big-migration.sh\n```\n\n**Let an agent check before it starts.** This gives it one tool, `get_allowance`:\n\n```sh\nclaude mcp add --scope user highwater -- /path/to/tide mcp\ncodex mcp add highwater -- /path/to/tide mcp\n```\n\n<details>\n<summary>What the JSON looks like</summary>\n\n```json\n{\n  \"recorded_at\": 1797868800,\n  \"accounts\": [\n    {\n      \"account\": \"OpenAI\",\n      \"provider\": \"codex\",\n      \"live\": true,\n      \"pace\": \"tight\",\n      \"left_percent\": 31.0,\n      \"window\": \"week\",\n      \"renews_at\": 1798153200,\n      \"runs_out_at\": 1798038000,\n      \"spare_at_renewal_percent\": 0.0,\n      \"session_left_percent\": 82.0,\n      \"session_resets_at\": 1797876000,\n      \"model_limits\": [],\n      \"tokens_last_24h\": 17600000,\n      \"outage\": null,\n      \"problem\": null,\n      \"read_at\": 1797868740\n    }\n  ]\n}\n```\n\nTimes are Unix seconds.\n\n</details>\n\n## How it works\n\n```mermaid\nflowchart LR\n  A[\"Each tool's own<br>usage report\"] --> W[Background worker]\n  B[\"Session records<br>on disk\"] --> W\n  W --> H[(\"History<br>63 days\")]\n  W --> U[\"highwater<br>window, tray, monitors, alerts\"]\n  W --> S[(\"Last state\")]\n  S --> T[\"tide<br>text, JSON, wait, MCP\"]\n```\n\n| Provider | Allowance | Tokens |\n|---|---|---|\n| Claude | `claude -p \"/usage\"`, with hooks off and nothing saved | `~/.claude/projects/**/*.jsonl` |\n| OpenAI | `account/rateLimits/read` from `codex app-server` | `~/.codex/sessions/**/*.jsonl` |\n| Devin | The plan status the CLI saves each time it runs | Its `sessions.db`, opened read-only |\n| Gemini | `agy -p \"/usage\"` | `~/.gemini/tmp/*/chats` |\n\n**Reading the records.** The first look runs in parallel. After that, only bytes added since the last\nlook are read. Tools often write one request several times as its answer grows, so requests are counted\nby id. On the development laptop, a first run over 1.2 GB of Claude logs and a 900 MB Devin database was\nready in about 3 seconds, with the files already in the system's cache.\n\n**Pace.** With `have` as the share of allowance left and `time` as the share of the window left:\n\n| Verdict | When |\n|---|---|\n| Plenty available | `have / time` is 2 or more, with at least 20% left |\n| On pace | 0.9 or more |\n| Getting tight | 0.5 or more |\n| Very tight | below that |\n\n**Forecast.** Half the average of the whole window, half the last two days, carried to renewal. It waits\nuntil six hours into a window before it says anything.\n\n**Drawing.** [egui](https://github.com/emilk/egui) on wgpu, with no web view. The harbour is drawn in code:\nthe water level is what's left, the boat and the waves follow your last 20 minutes of tokens, and the sun\nand moon follow the clock.\n\n## Themes\n\n| Night Watch | Campfire | Two-Ink Press | Clear View |\n|---|---|---|---|\n| ![Night Watch](docs/img/card-night-watch.webp) | ![Campfire](docs/img/card-campfire.webp) | ![Two-Ink Press](docs/img/card-two-ink.webp) | ![Clear View](docs/img/card-clear-view.webp) |\n\nA theme is one TOML file with colours, type, gauges, chart style and scenery. It inherits from a base, so\nit only says what's different:\n\n```toml\nbase = \"tide-table\"\nname = \"Ferry Green\"\n\n[colors]\nraised = \"#cfe3c8\"\naccent = \"#0a6b4f\"\n\n[shape]\ngauge = \"cells\"\n```\n\nSave it in the themes folder and the app picks it up while running. Or start from Settings, \"Make my own\nfrom this\", which writes the file and opens an editor with colour pickers. The full list of options is in\n[`themes/README.md`](themes/README.md).\n\n## Privacy\n\n- Read-only. It never sends a prompt, spends a reset credit, or changes a sign-in.\n- From session records it keeps times, token counts, folder names and model names, never what was said.\n- Highwater itself loads two things from the internet: the public status pages of Claude and OpenAI, to spot outages, and a small file on GitHub, to see if a new version is out. Each has a switch. The tools it asks contact their own services, as they always do.\n- Shared pictures and text name the provider, never the account or project. \"Copy image\" in Details is the exception: it copies exactly what's on screen.\n\nEverything is kept in one folder that you can open from Settings: `%APPDATA%\\Highwater` on Windows,\n`~/Library/Application Support/Highwater` on macOS, `~/.local/share/Highwater` on Linux.\n\n## Development\n\n```sh\ncargo run -- --sample     # the app, with made-up data\ncargo test --lib          # the tests\n```\n\n| Where | What |\n|---|---|\n| `src/model.rs` | Limits, windows, pace, forecast and wording |\n| `src/sources/` | One reader per provider, plus the session records |\n| `src/worker.rs` | The background schedule and history |\n| `src/theme.rs`, `themes/` | Loading, inheritance and the built-in themes |\n| `src/ui/` | Screens, charts, scenery, monitors, tray |\n| `src/cli.rs` | `tide`, including the MCP server |\n| `docs/` | The project's web page, plain HTML |\n\nSet `HIGHWATER_DATA` to a folder to keep test data apart from your own. `--screenshot out.png` saves a\npicture of the window and exits, and `--theme`, `--tab`, `--size` and `--hour` choose what's in it.\n\n**To add a provider,** write a function in `src/sources/` that returns a `Reading`, then add it to the\n`Provider` enum and let the compiler show you what's left. **To add a price,** put a `prices.toml` in the\ndata folder, in dollars per million tokens:\n\n```toml\n[model-name-prefix]\ninput = 2.0\noutput = 10.0\nwrite = 2.5\nread = 0.2\n```\n\nThe most useful help right now: trying it on macOS or Linux, and sending the output of `agy -p \"/usage\"`\nso the Gemini reader can be checked against the real thing.\n\n## License\n\n[Apache License 2.0](LICENSE). The typefaces in `assets/fonts` and `docs/fonts` keep their own license, the\n[SIL Open Font License 1.1](assets/fonts/LICENSES.md).\n\nHighwater is an independent project, not made by or connected to Anthropic, OpenAI, Google or Cognition.\nTheir names belong to them.\n"
       },
       "repositoryTopics": {
-        "nodes": []
+        "nodes": [
+          {
+            "topic": {
+              "name": "ai-budget"
+            }
+          },
+          {
+            "topic": {
+              "name": "ai-usage"
+            }
+          },
+          {
+            "topic": {
+              "name": "ai-usage-monitor"
+            }
+          },
+          {
+            "topic": {
+              "name": "equill-utility"
+            }
+          }
+        ]
       },
       "stargazerCount": 0,
-      "updatedAt": "2026-12-21T20:47:23Z",
+      "updatedAt": "2026-12-21T21:11:37Z",
       "url": "https://github.com/jparkerweb/highwater"
     },
     {
@@ -486,7 +584,7 @@
       },
       "description": "🌱 Code Garden layout for the Herdr desktop app",
       "forkCount": 1,
-      "homepageUrl": "herdr, pixel-art and coding-agents. Only herdr-layout",
+      "homepageUrl": "https://herdr.dev/layouts/jparkerweb/herdr-layout--code-garden/",
       "isArchived": false,
       "isFork": false,
       "issues": {
@@ -554,89 +652,17 @@
             "topic": {
               "name": "pixel-art"
             }
-          }
-        ]
-      },
-      "stargazerCount": 9,
-      "updatedAt": "2026-12-11T19:46:55Z",
-      "url": "https://github.com/jparkerweb/herdr-layout--code-garden"
-    },
-    {
-      "createdAt": "2024-11-16T21:22:07Z",
-      "defaultBranchRef": {
-        "name": "main"
-      },
-      "description": "🖋️ eQuill Labs website and digital assets",
-      "forkCount": 0,
-      "homepageUrl": "https://www.equilllabs.com/",
-      "isArchived": false,
-      "isFork": false,
-      "issues": {
-        "totalCount": 0
-      },
-      "languages": {
-        "edges": [
-          {
-            "node": {
-              "name": "JavaScript"
-            },
-            "size": 820
           },
-          {
-            "node": {
-              "name": "CSS"
-            },
-            "size": 4099
-          },
-          {
-            "node": {
-              "name": "HTML"
-            },
-            "size": 9096932
-          },
-          {
-            "node": {
-              "name": "Go Template"
-            },
-            "size": 166
-          },
-          {
-            "node": {
-              "name": "TypeScript"
-            },
-            "size": 60410
-          },
-          {
-            "node": {
-              "name": "Astro"
-            },
-            "size": 109767
-          }
-        ],
-        "totalSize": 9272194
-      },
-      "licenseInfo": null,
-      "name": "eQuill-Labs",
-      "primaryLanguage": {
-        "color": "#e34c26",
-        "name": "HTML"
-      },
-      "pushedAt": "2026-11-13T18:15:19Z",
-      "readme": {
-        "text": "# eQuill Labs\n\nPortfolio site for [eQuill Labs](https://www.equilllabs.com) — a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem.\n\nBuilt with **Astro 6**, **Tailwind CSS 4**, and a GitHub-driven data pipeline that keeps project content in sync with live repositories.\n\nDiscord: https://discord.gg/sp8AQQhMJ7\n\n---\n\n## Tech Stack\n\n| Layer | Tools |\n|-------|-------|\n| Framework | Astro 6, TypeScript |\n| Styling | Tailwind CSS 4, CSS custom properties, Geist + Instrument Serif fonts |\n| Content | Astro Content Collections, Markdown, gray-matter, remark |\n| Data | GitHub GraphQL API via `@octokit/graphql`, `gh` CLI |\n| OG Images | Satori (HTML to SVG) + resvg (SVG to PNG) |\n| Search | Pagefind (static search index) |\n| Icons | Lucide |\n| Testing | Playwright + axe-core (a11y), Lighthouse CI, html-validate |\n| Hosting | GitHub Pages |\n\n## Project Structure\n\n```\nsrc/\n├── components/\n│   ├── brand/          # Logo, wordmark, slash glyph\n│   ├── hero/           # Homepage hero (LivingIndex)\n│   ├── layout/         # Header, footer, theme toggle\n│   ├── projects/       # ProjectCard, ProjectGrid, filters, fallback art\n│   └── seo/            # Meta tags, JSON-LD structured data\n├── content/\n│   ├── projects/       # Markdown files for each project (auto-generated)\n│   └── pages/          # Static page content (about)\n├── layouts/            # BaseLayout, ProjectLayout\n├── lib/                # Utilities (OG rendering, README parsing, animations)\n├── pages/              # File-based routing\n│   ├── index.astro\n│   ├── about.astro\n│   ├── 404.astro\n│   ├── projects/       # Listing + dynamic [slug] detail pages\n│   └── og/             # Dynamic OG image endpoints\n└── styles/             # Global CSS, design tokens, dark/light themes\n\nscripts/                # Data pipeline (fetch, curate, render, blurbs)\ndata/                   # GitHub snapshot, build manifest, AI cache\nsite/                   # Curation config (featured.json)\ndocs/                   # Production build output (GitHub Pages)\npublic/                 # Static assets (brand, favicons, project images)\ntests/                  # E2E accessibility tests\n```\n\n## Getting Started\n\n**Requirements:** Node.js >= 20\n\n```bash\n# Install dependencies\nnpm ci\n\n# Start dev server\nnpm run dev\n\n# Build for production\nnpm run build\n\n# Preview production build\nnpm run preview\n```\n\n## Data Pipeline\n\nProject content is pulled from GitHub and rendered into Astro content collections. The pipeline requires the `gh` CLI authenticated with repo scope (`gh auth login -s repo`).\n\n```bash\n# Fetch repos from GitHub → data/github-snapshot.json\nnpm run refresh:fetch\n\n# Render snapshot into content markdown → src/content/projects/*.md\nnpm run refresh:render\n\n# Run both steps\nnpm run refresh:all\n```\n\n**Flow:**\n1. `refresh:fetch` queries the GitHub GraphQL API for all public repos\n2. `refresh:render` reads the snapshot + `site/featured.json` curation config, then generates markdown files with full frontmatter (stars, languages, topics, links, etc.)\n3. `astro build` compiles the site to `docs/`\n4. Pagefind indexes the output for client-side search\n\n### README Conventions\n\nWhen rendering project content, the pipeline scrapes each repo's README for extra metadata via `src/lib/readme-parse.ts`. Authoring your repo README with these conventions lets the generator pick things up automatically:\n\n| Signal | How to mark it in the README | Where it shows up |\n|--------|------------------------------|-------------------|\n| Hero banner | First `<img>` or `![alt](…)` whose alt contains `banner` (falls back to first image) | Card banner + project page hero |\n| Banner framing | A `data=\"…\"` attribute on that same `<img>`, holding CSS declarations | Applied as an inline `style` on the card and project-page banner `<img>` |\n| Tagline | First paragraph after the H1 | Card tagline + project page subtitle |\n| Features | Bulleted list under a heading matching `features` / `why` / `highlights` | (reserved for future use) |\n| Demo link | Any `<a>` tag with `data-tag=\"demo\"` , e.g. `<a href=\"https://semantic-chunking.equilllabs.com/\" data-tag=\"demo\">semantic-chunking.equilllabs.com</a>` | \"Demo\" link on the project page sidebar, rendered above the Repository link |\n| Install snippet | First fenced code block whose first line starts with `npm` / `pnpm` / `yarn` / `bun` / `npx` | (reserved for future use) |\n\n#### Framing the banner with `data=\"…\"`\n\nA banner that looks right at full width in a README is often cropped badly by the card, which renders it in a short fixed-height box with `object-fit: cover`. To steer that crop from the repo itself, put CSS declarations in a `data` attribute on the banner `<img>`:\n\n```html\n<img\n  src=\"https://raw.githubusercontent.com/jparkerweb/cottage-garden/refs/heads/main/cottage-garden.jpg\"\n  alt=\"banner\"\n  data=\"object-position:bottom;\"\n  style=\"max-height:400px\">\n```\n\n`refresh:render` stores that value as `banner.style` in the project's frontmatter, and `ProjectCard.astro` / `ProjectLayout.astro` apply it as an inline `style` on the banner `<img>`, layering over the component's own CSS. The example above keeps the bottom of the image in frame instead of the default centered crop.\n\nNotes:\n\n- Only the `data` attribute is read. The `style` attribute on the README `<img>` is ignored (it governs how the image renders on GitHub, which is a different box).\n- Values are sanitized before use: only well-formed `prop: value` declarations survive, and anything containing markup characters, braces, or `url(...)` is dropped. The result is capped at 300 characters.\n- `object-position`, `object-fit`, `transform`, and `filter` are the useful ones in practice. The banner box sizing itself stays under the site's control.\n- Relative image paths (`docs/banner.png`) are resolved to `raw.githubusercontent.com` on the repo's default branch, so a banner does not need an absolute URL in the README.\n\nThe `data-tag=\"demo\"` attribute is the canonical, explicit marker for a live demo URL — it takes priority over the older heuristic that matched link text/URLs containing `demo`, `live`, `playground`, or `try it`. Prefer the attribute in new READMEs so the intent is unambiguous.\n\n### Project Categories (GitHub Topics → Type)\n\nEvery project on the site is tagged with a **category** (shown as the \"Type\" filter on the projects page and as `data-type` on each card). The category is **auto-derived** from the repo's GitHub topics and homepage URL during `npm run refresh:render`, by `deriveCategory()` in [`scripts/curate.ts`](scripts/curate.ts).\n\n**The 7 categories:**\n\n| Category | What it means | Examples |\n|----------|---------------|----------|\n| `library` | Reusable package / importable code (npm, etc.) | `semantic-chunking`, `chunk-match`, `down-craft` |\n| `plugin` | Extension to a host app (Obsidian, browser, etc.) | `pixel-banner`, `rich-foot` |\n| `cli` | Command-line tool or shell script | `ps-win-dir-size`, `add-block-to-hosts` |\n| `service` | Deployable server, API, proxy, MCP server, container | `mcp-sqlite`, `bedrock-proxy-endpoint` |\n| `utility` | General-purpose helper tool that doesn't fit the shapes above | *(tag with `util`, `utility`, or `tool`)* |\n| `app` | Standalone application with a live site/demo | `shrinkray`, `web-augmented-generation` |\n| `demo` | Example / experiment / learning project (the default) | `htmldiff-example`, `ollama-structured-output-test` |\n\n#### How to control a project's category\n\nThe derivation checks rules in priority order — the **first rule that matches wins**. Use these by adding the corresponding **GitHub topics** to your repo (Settings → About → Topics) or by setting its **homepage URL**.\n\n1. **Explicit override (always wins)** — add one of these topics to force a category:\n   - `equill-library` · `equill-plugin` · `equill-cli` · `equill-service` · `equill-utility` · `equill-app` · `equill-demo`\n\n2. **Service** — any of: `mcp`, `mcp-server`, `api`, `proxy`, `endpoint`, `serverless`, or homepage on `hub.docker.com`\n\n3. **Plugin** — any of: `obsidian-plugin`, `obsidian`, `plugin`, `browser-extension`\n\n4. **Library** — any of: `npm`, `npm-package`, `library`, or homepage on `npmjs.com/package/…`\n\n5. **CLI** — any of: `cli`, `powershell`, `bash-script`, `shell-script`\n\n6. **Utility** — any of: `util`, `utility`, `tool`\n\n7. **App** — repo name ends in `-app`, OR a non-npm / non-dockerhub homepage URL is set\n\n8. **Demo** — the fallback when nothing else matches\n\n#### Tips\n\n- **Adding `equill-<category>` is the safest way to lock in a category** regardless of other topics. Use it when the automatic rules pick the wrong bucket.\n- Topic order doesn't matter — matching is set-based.\n- Topics are case-insensitive on our side, but GitHub stores them lowercase.\n- After changing topics on GitHub, run `npm run refresh:all` to re-pull the snapshot and regenerate the markdown.\n- **Want a new category?** Edit the `deriveCategory()` function in `scripts/curate.ts`, then update the three enum locations: `scripts/render-content.ts`, `src/content.config.ts`, and the `TYPES` array in `src/components/projects/ProjectFilters.astro`.\n\n### Curation\n\n`site/featured.json` controls which projects are featured, hidden, or reordered:\n\n```json\n{\n  \"featured\": [\"pixel-banner\", \"semantic-chunking\", \"mcp-sqlite\"],\n  \"hidden\": [\"dotfiles*\", \"*-personal\"],\n  \"hideTopics\": [\"not-portfolio\", \"private-project\"],\n  \"order\": { \"semantic-chunking\": 1 }\n}\n```\n\n## Scripts\n\n| Script | Description |\n|--------|-------------|\n| `npm run dev` | Astro dev server with hot reload |\n| `npm run build` | Production build + Pagefind indexing |\n| `npm run preview` | Serve production build locally |\n| `npm run check` | Type-check Astro files |\n| `npm run format` | Format code with Prettier |\n| `npm run refresh:fetch` | Fetch GitHub data |\n| `npm run refresh:render` | Generate content from snapshot |\n| `npm run refresh:all` | Fetch + render |\n| `npm run validate:html` | Validate build output HTML |\n| `npm run test:a11y` | Accessibility tests (Playwright + axe-core) |\n| `npm run test:lighthouse` | Lighthouse CI performance audit |\n\n## Pages\n\n- **Home** (`/`) — Featured projects grid, hero section, about teaser\n- **Projects** (`/projects/`) — Full catalog with search and filtering\n- **Project Detail** (`/projects/[slug]/`) — Banner, metadata, README content, sidebar links\n- **About** (`/about/`) — Bio, focus areas, timeline\n- **OG Images** (`/og/[slug].png`) — Dynamically rendered social preview images\n\n## Analytics\n\nThe site uses self-hosted **[Umami](https://umami.is/)** (cookieless, GDPR-friendly) at `https://umami.jparkerweb.com`. The tracker snippet lives in `src/layouts/BaseLayout.astro` and only fires on the production domains, so dev and preview traffic isn't counted. Every page inherits tracking automatically through `BaseLayout`. See [`AGENTS.md → Analytics`](./AGENTS.md#analytics) for the website ID, custom-event API, and operational notes.\n\n## Theming\n\nDark theme is the default. Light theme is available via toggle. Design tokens live in `src/styles/tokens.css` with theme overrides in `src/styles/themes/`.\n\n## Deployment\n\nThe site deploys to GitHub Pages from the `docs/` directory. The custom domain `www.equilllabs.com` is configured via `public/CNAME`.\n\n```bash\nnpm run build    # outputs to docs/\ngit add docs/\ngit commit -m \"build: update site\"\ngit push\n```\n"
-      },
-      "repositoryTopics": {
-        "nodes": [
           {
             "topic": {
-              "name": "not-portfolio"
+              "name": "equill-plugin"
             }
           }
         ]
       },
-      "stargazerCount": 0,
-      "updatedAt": "2026-11-11T19:56:13Z",
-      "url": "https://github.com/jparkerweb/eQuill-Labs"
+      "stargazerCount": 9,
+      "updatedAt": "2026-12-21T21:14:56Z",
+      "url": "https://github.com/jparkerweb/herdr-layout--code-garden"
     },
     {
       "createdAt": "2025-10-08T17:10:12Z",
