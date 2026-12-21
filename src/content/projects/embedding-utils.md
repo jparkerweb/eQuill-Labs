@@ -51,13 +51,13 @@ links:
   repo: 'https://github.com/jparkerweb/embedding-utils'
   homepage: 'https://www.npmjs.com/package/embedding-utils'
 featured: true
-sortOrder: 3
+sortOrder: 4
 status: active
 lastCommit: '2026-08-14T20:35:30Z'
 _source:
   repo: 'https://github.com/jparkerweb/embedding-utils'
   sha: HEAD
-  fetchedAt: '2026-11-11T04:00:07.508Z'
+  fetchedAt: '2026-12-21T21:07:32.083Z'
 ---
 A TypeScript library covering vector math, similarity search, ANN indexing, clustering, async pipelines, evaluation metrics, and multi-provider embedding generation behind a single import, with zero production dependencies. It targets semantic search, RAG pipelines, recommendation engines, duplicate detection, and document clustering without pulling in heavy ML frameworks or vector databases. The API includes HNSW approximate nearest-neighbor search, hybrid search with reciprocal rank fusion and score normalization, HDBSCAN clustering, aggregation, quantization, and random-projection dimensionality reduction. It also provides markdown-aware chunking, storage, model management, and higher-level APIs, plus documented local inference setup and multiple embedding providers.
 

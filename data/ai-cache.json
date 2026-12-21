@@ -1224,6 +1224,73 @@
     "shortDescription": "An Obsidian plugin that enhances the note footer with backlinks, outlinks, and created/modified dates.",
     "slug": "rich-foot"
   },
+  "5561a3c7de857990392dc1db2b6e714f90a6ccb4e9c92126ee9badc48bda8920": {
+    "generatedAt": "2026-12-21T21:01:19.638Z",
+    "longDescription": "Plan2Code is a spec-driven workflow for AI coding agents that you work through on a page in your browser. The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while the agent does the work. An approved plan becomes phase documents, and the agent builds to them one phase at a time; the specs are plain files in your repo, so the next session, agent and engineer start from the same plan. The steps run from an optional Pathfinder through Plan, Document, Implement and Finalize, alongside cards such as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, PR Prep, Write missing tests, Clear out dead code, Update dependencies, Prototype a screen, Changelog and Git. The page also has an Ask tab for quick questions, a private Notebook, a session meter that suggests a fresh session as one grows long, and forty-eight built-in themes, with a Themes card for making your own. A desktop app for Windows, macOS and Linux puts the dashboard and the agent's terminal side by side, and the Loop builds every remaining phase of a spec with one fresh agent per phase. The `plan2code` command opens the dashboard directly in Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be added as a custom agent. Version 3.4.4 is Apache 2.0 licensed.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "Plan2Code is a spec-driven workflow for AI coding agents. You work through it on a page in your browser",
+      "the dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while your agent does the work",
+      "An approved plan becomes phase documents, and the agent builds to them one phase at a time",
+      "Plain files in your repo",
+      "so the next session, agent and engineer start from the same plan",
+      "optional · for an idea too big or unclear to plan",
+      "Quick task: a small change",
+      "Review: a second opinion",
+      "Handoff: pack this conversation",
+      "Codebase X-ray: explain",
+      "Diagnose a bug: find the cause",
+      "PR Prep: run the checks",
+      "Write missing tests: find untested code",
+      "Clear out dead code: find what nothing uses",
+      "Update dependencies: label each update",
+      "Prototype a screen: several versions",
+      "Changelog: check the CHANGELOG version",
+      "Git: branches, pull, push and commits",
+      "Ask a quick question any time",
+      "is a private pad of your own",
+      "as a session grows long and suggests a fresh one",
+      "Forty-eight come built in",
+      "makes a theme from plain words",
+      "A desktop window with the dashboard and your agent's terminal side by side, for Windows, macOS and Linux",
+      "It builds every remaining phase of a spec, one fresh agent per phase",
+      "open the dashboard directly in Claude Code, Devin and Codex",
+      "GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI come as starter templates, and you can add any other agent CLI as a custom agent",
+      "Version 3.4.4 · Apache 2.0"
+    ],
+    "shortDescription": "A spec-driven workflow for AI coding agents, with a browser dashboard where every step is a card and a desktop app.",
+    "slug": "plan2code"
+  },
+  "568a824c4f18aeb3ef392c3baffbda0a7049a2d21ac0bb4dc3a6a8508f1c3bee": {
+    "generatedAt": "2026-12-21T21:01:19.639Z",
+    "longDescription": "Bedrock Wrapper is an npm package that simplifies the integration of existing OpenAI-compatible API objects with AWS Bedrock's serverless inference LLMs. It takes an `awsCreds` object and an OpenAI chat completions object, with messages in OpenAI's role/content format, and returns either a streamed or an unstreamed response. Requests use the Invoke API by default and can switch to Bedrock's Converse API with `useConverseAPI: true`; models that only support Converse use it automatically. The supported model list covers Claude, Nova, GPT, Mistral, Qwen, DeepSeek, Gemma, Kimi, Grok and others, and can be read programmatically with `listBedrockWrapperSupportedModels`. It also handles thinking models with optional reasoning output, base64 or URL image input on models with image support, stop sequences, and model-specific parameter restrictions. The companion Bedrock Proxy Endpoint project spins up a custom OpenAI server endpoint using the standard `baseUrl` and `apiKey` params.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "Bedrock Wrapper is an npm package that simplifies the integration of existing OpenAI-compatible API objects with AWS Bedrock's serverless inference LLMs",
+      "create an awsCreds object",
+      "openai's role/content format",
+      "if calling the unstreamed version",
+      "You can now optionally use AWS Bedrock's Converse API instead of the Invoke API by passing useConverseAPI: true",
+      "Some models only support the Converse API and will automatically use it",
+      "Claude-Opus-5-5",
+      "Nova-Pro",
+      "GPT-5.5",
+      "Mistral-Large-3",
+      "Qwen3-32B",
+      "DeepSeek-V3.2",
+      "Gemma-3-27b",
+      "Kimi-K3",
+      "Grok-4.7",
+      "To return the list progrmatically you can import and call listBedrockWrapperSupportedModels",
+      "To use thinking mode and see the model's reasoning process, set include_thinking_data: true",
+      "You can also use a direct URL to an image instead of base64 encoding",
+      "Stop sequences are custom text sequences",
+      "Some AWS Bedrock models have specific parameter restrictions that are automatically handled by the wrapper",
+      "spin up your own custom OpenAI server endpoint"
+    ],
+    "shortDescription": "npm package that adapts OpenAI-compatible API objects to AWS Bedrock serverless inference LLMs.",
+    "slug": "bedrock-wrapper"
+  },
   "57a21a73b2b9efa175646ccbfb016d94955c7c2011c144ff3af5ce5072df7278": {
     "generatedAt": "2026-04-21T18:19:31.431Z",
     "longDescription": "Provides a live preview editor with nine print-optimized themes and syntax highlighting via Shiki. PDF export supports customizable page sizes, margins, and page numbers. Runs locally via Node.js or as a Docker container from `ghcr.io/jparkerweb/print-mark`.",
@@ -1401,6 +1468,28 @@
     ],
     "shortDescription": "Portfolio site for eQuill Labs — a catalog of open-source projects by Justin Parker, built with Astro 6 and a GitHub-driven data pipeline.",
     "slug": "equill-labs"
+  },
+  "680bd9f5639ebde7e2b9c20dbc292b9824570cf11a39821e52db3aa7a50e5e2c": {
+    "generatedAt": "2026-12-21T21:07:34.043Z",
+    "longDescription": "Remove-PhantomApps is a PowerShell script that finds and removes \"phantom\" apps from Settings > Apps > Installed apps on Windows 11: entries that still show in the list even though the app itself is gone. It runs as a dry run by default and changes nothing unless you pass `-Remove`, which asks for confirmation first. It covers classic Win32/MSI installs and AppX/MSIX (Store) packages, and flags an entry only when the evidence on disk is gone, such as a missing uninstaller and install folder. Each Uninstall key is exported to a `.reg` file before it is deleted so it can be restored with a double-click, while AppX packages are not backed up. The script removes only the entry, never files on disk, and logs everything removed or failed. It needs PowerShell 5.1 or 7+, with administrator rights for a full cleanup.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "A PowerShell script that finds and removes \"phantom\" apps from Settings > Apps > Installed apps on Windows 11",
+      "still shows in the Installed apps list even though the app itself is gone",
+      "Dry run by default. Nothing is changed unless you pass -Remove",
+      "asks for confirmation first",
+      "classic Win32/MSI installs and AppX/MSIX (Store) packages",
+      "An entry is only flagged when the evidence on disk is gone",
+      "the uninstaller executable does not exist, and the install folder (if one is recorded) does not exist",
+      "Each Uninstall key is exported to a .reg file before it is deleted, so any removal can be undone by double-clicking the file",
+      "AppX packages are not backed up",
+      "The script only removes the entry. It never deletes files on disk",
+      "Log file of everything removed or failed",
+      "PowerShell 5.1 or PowerShell 7+",
+      "Administrator rights for a full cleanup"
+    ],
+    "shortDescription": "PowerShell script that finds and removes \"phantom\" entries from the Installed apps list on Windows 11.",
+    "slug": "remove-phantomapps-win11"
   },
   "6a65b0d7ba3ea85b439d044fb6476dc8bfa692afeb8e2a31a4676f0855f7a819": {
     "generatedAt": "2026-09-04T20:03:54.204Z",
@@ -1614,6 +1703,26 @@
     "shortDescription": "DataviewJS script that renders a Markdown image in Reading View using a local field for the source.",
     "slug": "obsidian-image-from-field"
   },
+  "76f04a8564d3f33795c978f5898d18aa0fe74d4e730e678e5761b8d77506f36e": {
+    "generatedAt": "2026-08-22T04:00:20.740Z",
+    "longDescription": "Authoritative governing documents for the Summit Ridge townhome HOA live as read-only ground truth in a source directory, and an AI assistant synthesizes them into a structured wiki that can be queried in plain English. The approach follows Andrej Karpathy's LLM Wiki pattern: instead of doing one-shot RAG over raw documents on every question, the model incrementally builds and maintains a persistent, cross-linked markdown wiki, so knowledge compounds and contradictions get flagged once rather than rediscovered every query. An ask command answers questions using the wiki as authoritative context, with citations back to the original source sections. A sync command incrementally rebuilds the wiki when source documents change, re-ingesting only files whose SHA-256 hash changed. The generated tree includes a categorized index of every wiki page and an append-only log of sync runs.",
+    "model": "claude-opus-5",
+    "quotedSpans": [
+      "An LLM-maintained knowledge base for the Summit Ridge townhome HOA.",
+      "Authoritative governing documents live in `source/`; an AI assistant synthesizes them into a structured wiki under `wiki/` that you can query in plain English.",
+      "Inspired by [Andrej Karpathy's LLM Wiki pattern]",
+      "instead of doing one-shot RAG over raw documents on every question, the LLM incrementally builds and maintains a persistent, cross-linked markdown wiki",
+      "Knowledge compounds; contradictions get flagged once, not rediscovered every query.",
+      "An **ask** command that answers questions using the wiki as authoritative context, with citations back to the original source sections.",
+      "A **sync** command that incrementally rebuilds the wiki when source documents change",
+      "only files whose SHA-256 hash changed get re-ingested",
+      "index.md               ← categorized catalog of every wiki page",
+      "log.md                 ← append-only chronological record of sync runs",
+      "source/                    ← immutable governing documents (read-only ground truth)"
+    ],
+    "shortDescription": "An LLM-maintained knowledge base for the Summit Ridge townhome HOA, queryable in plain English with citations to source sections.",
+    "slug": "summit-ridge-wiki"
+  },
   "7786f58c991e13c9a7a76ea5a7609cd15f1dc57a9d485c96b4827fec1a07e7ff": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
     "longDescription": "Uses tesseract.js, mammoth, pdf.js, and turndown to convert documents to Markdown format. For PDFs, it also provides an option to use vLLMs (Vision Large Language Models) for advanced OCR capabilities using the OpenAI API.",
@@ -1821,6 +1930,29 @@
     "shortDescription": "Lightweight, self-hosted web application for curating and managing your frequently visited links.",
     "slug": "simple-linkz"
   },
+  "82998f8a59e01831b6d5367002d8583a5ffd9f25701639fa402d4fd0dd9e9014": {
+    "generatedAt": "2026-11-11T04:01:41.622Z",
+    "longDescription": "An Obsidian plugin that adds customizable banner images to notes. It can generate banners with AI, browse the Pixel Banner Plus Collection of images and videos, or fetch images by keyword from Pexels, Pixabay, Flickr, and Unsplash, and it also supports local vault images, external `file:///` references, direct URLs, and MP4/MOV video banners. All banner aspects are controlled through Obsidian's note properties, with control over position, transparency, border radius, animation, display mode, and banner icons; a note can also carry just an icon, shown as a compact header. Notes exported with Obsidian's Export to PDF keep their banner at the top of the first page. Workflow features include a visual banner selection modal, command-palette and hotkey integration, quick action icons, and folder-specific default settings. The plugin collects no analytics and contacts outside services only when you set them up.",
+    "model": "claude-opus-5-5",
+    "quotedSpans": [
+      "AI-Generated Banners: Create stunning, custom banners using AI generation",
+      "Browse and use professional banner images and videos from the integrated Pixel Banner Plus Collection",
+      "Connect to Pexels, Pixabay, Flickr, and Unsplash to automatically fetch banner images based on keywords",
+      "Reference images outside your vault using the `file:///` protocol",
+      "Add dynamic MP4 and MOV videos from your vault as animated banners",
+      "Control all banner aspects through Obsidian's `properties` feature",
+      "Choose between display modes (cover, auto, contain)",
+      "Give a note just an icon (emoji, text or image) and it shows as a compact header",
+      "Notes exported with Obsidian's Export to PDF keep their banner at the top of the first page",
+      "Banner Selection Modal: Quick visual picker for local images",
+      "Access all banner functions via command palette and hot keys",
+      "Folder-Specific Settings: Configure default banner behavior per folder",
+      "it contacts the other services below only when you set them up",
+      "It collects no analytics and sends nothing about your notes."
+    ],
+    "shortDescription": "Obsidian plugin that adds customizable banner images to notes, including AI-generated banners and images from Pexels, Pixabay, Flickr, and Unsplash.",
+    "slug": "pixel-banner"
+  },
   "82ad6614da5c81d72dec78fc77c1a3b0958ae4000d99b5ada66a5d23f99874db": {
     "generatedAt": "2026-08-27T05:13:14.527Z",
     "longDescription": "Plan2Code is a spec-driven workflow that keeps planning and building separate for AI coding agents. You approve a plan, the plan becomes a set of phase documents in your repo, and the agent builds to those documents one phase at a time, so progress lives in files instead of chat history and the next session, the next agent, and the next engineer all start from the same specs. The workflow is six commands, each posted separately, two of which are optional. Installation requires Node.js 18 or later and network access and runs through the skills CLI: the installer builds the workflow as Agent Skills, delegates installation to skills add, cleans up after itself, and presents a menu covering install, install with dev tools, uninstall, and custom options. It supports every agent supported by the skills CLI, including Claude Code, Cursor, GitHub Copilot, Windsurf, Codex, Zed, Gemini CLI, Cline and Roo. Version 2.2.0 is MIT licensed.",
@@ -1874,6 +2006,30 @@
     "shortDescription": "npm package that simplifies the integration of existing OpenAI-compatible API objects with AWS Bedrock's serverless inference LLMs.",
     "slug": "bedrock-wrapper"
   },
+  "8c8f07943d85f3b29e3ee9fb7c8960578625e7777c941e56f610904aebc1e2a0": {
+    "generatedAt": "2026-12-21T21:01:19.639Z",
+    "longDescription": "dmail is an AutoHotkey v2 script for the new Outlook for Windows (`olk.exe`). With a message selected, pressing F9 finds every message from that sender and selects them all, so you can review the selection and press Delete yourself; the script never deletes anything. It opens the context menu, picks Find related > Messages from this sender, waits for the search results to load, then selects them, retrying and verifying the selection. The hotkey only fires when new Outlook is the active window and keyboard focus is on an item inside the message list, and F9 passes through unchanged anywhere else. When a run fails, a tooltip names the step that failed and a dump of the open menus is written to the desktop. It runs on Windows 10 or 11, uses the included UIA-v2 library, and can be compiled into a standalone exe; classic Outlook is not supported.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "An AutoHotkey v2 script for the new Outlook for Windows (olk.exe)",
+      "With a message selected, press F9 and dmail finds every message from that sender and selects them all, so you can review the selection and press Delete yourself",
+      "dmail never deletes anything",
+      "Opens the context menu and picks Find related > Messages from this sender",
+      "Waits for the search results to load",
+      "retrying and verifying the selection",
+      "The active window belongs to olk.exe (new Outlook)",
+      "Keyboard focus is on an item inside the Message list",
+      "F9 passes through to the application unchanged",
+      "a tooltip names the step that failed",
+      "writes a dump of the open menus to olk-menu-dump.txt on your desktop",
+      "Windows 10 or 11",
+      "UIA.ahk (UIA-v2), included in this repo",
+      "Building a standalone exe",
+      "Classic Outlook (OUTLOOK.EXE) is not supported"
+    ],
+    "shortDescription": "AutoHotkey v2 script for the new Outlook for Windows that finds and selects every message from a sender with one key.",
+    "slug": "dmail"
+  },
   "8d111243471662566f24e2d86dd66ec74f18aae0088012e9085bfd033ccc2665": {
     "generatedAt": "2026-04-21T18:19:31.431Z",
     "longDescription": "Detects whether the clipboard holds an image or text and saves it as either a JPEG or a UTF-8 text file using a `YYYYMMDD_HHMMSS` filename. Duplicate filenames are resolved by appending a number. Save path and an optional post-save Explorer open are controlled via a generated `clip-to-file.ini` file.",
@@ -1906,6 +2062,30 @@
     ],
     "shortDescription": "Node.js application that performs web-augmented generation using various LLM providers and web search results from SearXNG.",
     "slug": "web-augmented-generation"
+  },
+  "8e90c1822e02bb5b14658112f0bf938c50a2758c24dc550bce1d4839e3d034b8": {
+    "generatedAt": "2026-12-21T21:01:19.640Z",
+    "longDescription": "Simple Linkz is a self-hosted web application for curating and managing frequently visited links, built with vanilla JavaScript, Node.js, and Tailwind CSS. The dashboard offers grid, list, or cards layouts, 20 theme presets plus your own accent and background colors, and adjustable corner radius, font, and link spacing, with changes previewed live. Links can be searched, organized with custom colored tags, and reordered by drag and drop, with icons from Material Icons, Font Awesome, or custom uploads and automatically fetched favicons. Login is password-hashed with session management, backed by rate limiting and CSRF protection. Links, tags, and preferences export to a JSON file and can be imported back. It deploys with Docker or docker-compose, supports serving from subpaths behind a reverse proxy through `BASE_PATH`, and installs as a PWA on mobile devices.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "self-hosted web application for curating and managing your frequently visited links. Built with vanilla JavaScript, Node.js, and Tailwind CSS",
+      "Choose between grid, list, or cards layout",
+      "20 theme presets plus your own accent and background colors",
+      "Adjust corner radius, font, and the gap between links",
+      "Changes preview live",
+      "Organize links with custom colored tags",
+      "Reorder links easily",
+      "Choose from Material Icons, Font Awesome, or upload custom icons",
+      "Automatically fetches favicons",
+      "Password-hashed login with session management",
+      "Rate limiting and CSRF protection",
+      "Save the JSON file (links, tags, and preferences)",
+      "Easy deployment with Docker or docker-compose",
+      "Built-in BASE_PATH support for serving from subpaths",
+      "Install as an app on mobile devices"
+    ],
+    "shortDescription": "A self-hosted web app for curating and managing your frequently visited links.",
+    "slug": "simple-linkz"
   },
   "8f7f7bb411c8c0208f27980a0c3b9b5f8eb3cfc0cb0f69438cb6e80a4119f105": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
@@ -2192,6 +2372,34 @@
     "shortDescription": "npm package that adapts existing OpenAI-compatible chat completion objects to AWS Bedrock's serverless inference LLMs.",
     "slug": "bedrock-wrapper"
   },
+  "b36ef078b82011623bbee66bf48e4250a89f226b565e680e4024ba79bb5c27ac": {
+    "generatedAt": "2026-12-21T21:01:19.636Z",
+    "longDescription": "Highwater is a native desktop app and a terminal command, written in Rust, that shows how much of your Claude, OpenAI, Gemini and Devin allowance is left and whether it will last until it renews. It reads the tools you're already signed in to, with no account, API key or telemetry, draws each allowance against even pace, and carries your pace forward to name the day you'd run out. It tracks the weekly or monthly allowance, the 5-hour session, a model's own cap and reset credits about to expire, and breaks token use down by project, model, effort and subagent, with an estimated cost at public API rates for Claude models. Small monitor windows stay on top, and themes are TOML files that reload while the app runs. The companion `tide` command gives the same numbers as text, JSON or a status line, can hold a long job until no limit or outage is in the way, and runs as a read-only MCP server over stdio so an agent can check before it starts. It is developed and tested on Windows 11; macOS and Linux compile from the same code but have not been run yet, and the Gemini reader has not been tried against a live account.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "native desktop app and a terminal command, written in Rust",
+      "See how much of your Claude, OpenAI, Gemini and Devin allowance is left, and whether it will last until it renews",
+      "already signed in to, works out your pace, and names the day you'd run out. No account, no API key, no telemetry",
+      "Each card draws your allowance against even pace",
+      "Your pace is carried forward to renewal",
+      "The weekly or monthly allowance, the 5-hour session, a model's own cap, and reset credits about to expire",
+      "break it down by project, model, effort and subagent",
+      "An estimate at public API rates, for Claude models",
+      "Small windows that stay on top",
+      "A theme is one TOML file",
+      "edits reload while the app runs",
+      "The same numbers as text, JSON, a status line",
+      "Holds until no limit or outage is in the way, then exits",
+      "Hold a long job until there's room",
+      "A read-only MCP server over stdio",
+      "Let an agent check before it starts",
+      "Developed and tested here",
+      "Compile from the same code, not yet run",
+      "Written, but not yet tried against a live account"
+    ],
+    "shortDescription": "Native desktop app and terminal command that shows how much of your Claude, OpenAI, Gemini and Devin allowance is left and whether it will last.",
+    "slug": "highwater"
+  },
   "b40e8c8aebf9dc9ecdac8d5fe1fa6ff8f27b2683fb118cfce9effb424b413fe5": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
     "longDescription": "Allows hotlinking images by directly returning the image data. Fetches images from the Pexels API based on query parameters such as size, keyword, and orientation. If no keyword is provided, a random keyword from a list of 300 random words is used.",
@@ -2354,6 +2562,31 @@
     "shortDescription": "Self-hosted dashboard for curating and managing frequently visited links, built with vanilla JS, Node.js, and Tailwind.",
     "slug": "simple-linkz"
   },
+  "be6f6a4e8f37fea1eced1f857f8ca560763643034240d3211d141990f01b1193": {
+    "generatedAt": "2026-12-21T21:01:19.640Z",
+    "longDescription": "Code Garden is a layout for Herdr that turns every coding agent into a potted house plant with a face. Each plant sways while its agent works, droops and asks for water when it needs you, blooms when it's done, and dozes off when it's idle, and it grows from Seedling to Full grown as the agent's total working time adds up. There are 16 plants to choose from, picked from a badge in the pane header, with defaults such as a sunflower for Claude and a cactus for Codex. A watering can button jumps straight to agents that need you, a pixel sky follows the time of day, and 70 little garden scenes play under the title. Terminals, tabs, splits, keys, and the Files and Changes panels work as in Herdr's default layout. Plants are ASCII pixel maps, and scenes, sky and colors can also be edited. It was built and tested on Herdr 0.1.17, and nothing reaches the network.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "as a layout for Herdr",
+      "Every agent becomes a little potted house plant with a face",
+      "It sways while the agent works, droops and asks for water when it needs you, blooms when it's done, and dozes off when it's idle",
+      "Plants grow from Seedling to Sprouting, Leafy and Full grown as their agent's total working time adds up",
+      "16 plants to choose from. Click the plant badge in any pane header",
+      "Claude is a sunflower, Codex a cactus",
+      "A watering can button on agents that need you. Click it to jump straight to them",
+      "a pixel sky that follows the time of day",
+      "70 little garden scenes under the title",
+      "Everything else (terminals, tabs, splits, keys, the Files and Changes panels) works exactly as in Herdr's default layout",
+      "each plant is an ASCII pixel map",
+      "Add scenes:",
+      "Change the sky or grass:",
+      "Colours: themes/code-garden.json",
+      "Built and tested on Herdr 0.1.17",
+      "Nothing reaches the network"
+    ],
+    "shortDescription": "A pixel-art garden layout for Herdr that turns every coding agent into a potted plant whose mood matches its status.",
+    "slug": "herdr-layout-code-garden"
+  },
   "bf0dc7f920b41260013810fe3f760b666e00a9d250af4872220192055e44622f": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
     "longDescription": "Output formats include Discord, GitHub, Ko-Fi, X (Twitter), and Obsidian notes with CSS styling. Supports project types like NPM packages, Obsidian plugins, demo links, and GitHub repositories, with semantic version and HTTPS URL validation.",
@@ -2474,6 +2707,28 @@
     ],
     "shortDescription": "Interactive installer for Git Worktree Management skill, creating SKILL.md files following the Agent Skills standard.",
     "slug": "ai-skill-git-worktree"
+  },
+  "c68979b29a7390ba0a72be35f857614b9071eedc4d00ef9f5bd94d166324c5fa": {
+    "generatedAt": "2026-12-21T21:01:19.640Z",
+    "longDescription": "Remove-PhantomApps is a PowerShell script that finds and removes \"phantom\" apps from Settings > Apps > Installed apps on Windows 11: entries that still show in the list even though the app itself is gone. It runs as a dry run by default and changes nothing unless you pass `-Remove`, which asks for confirmation first. It covers classic Win32/MSI installs and AppX/MSIX (Store) packages, and flags an entry only when the evidence on disk is gone, such as a missing uninstaller and install folder. Each Uninstall key is exported to a `.reg` file before it is deleted so it can be restored with a double-click, while AppX packages are not backed up. The script removes only the entry, never files on disk, and logs everything removed or failed. It needs PowerShell 5.1 or 7+, with administrator rights for a full cleanup.",
+    "model": "claude-opus-5-6",
+    "quotedSpans": [
+      "A PowerShell script that finds and removes \"phantom\" apps from Settings > Apps > Installed apps on Windows 11",
+      "still shows in the Installed apps list even though the app itself is gone",
+      "Dry run by default. Nothing is changed unless you pass -Remove",
+      "asks for confirmation first",
+      "classic Win32/MSI installs and AppX/MSIX (Store) packages",
+      "An entry is only flagged when the evidence on disk is gone",
+      "the uninstaller executable does not exist, and the install folder (if one is recorded) does not exist",
+      "Each Uninstall key is exported to a .reg file before it is deleted, so any removal can be undone by double-clicking the file",
+      "AppX packages are not backed up",
+      "The script only removes the entry. It never deletes files on disk",
+      "Log file of everything removed or failed",
+      "PowerShell 5.1 or PowerShell 7+",
+      "Administrator rights for a full cleanup"
+    ],
+    "shortDescription": "PowerShell script that finds and removes \"phantom\" entries from the Installed apps list on Windows 11.",
+    "slug": "remove-phantomapps-win11"
   },
   "c7197de72a8dbacb8c26adfef4cd89fc327d61b9d7ea1cfc0f5d6633b8dd7b5f": {
     "generatedAt": "2026-04-15T23:30:00.000Z",
@@ -3334,6 +3589,25 @@
     "quotedSpans": [],
     "shortDescription": "",
     "slug": "jparkerweb"
+  },
+  "fe3c691c02cca99151231036421150d9b08f4eb69269a7306207dc2e959cc8d4": {
+    "generatedAt": "2026-10-06T01:56:41.353Z",
+    "longDescription": "Portfolio site for eQuill Labs, a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem. It is built with Astro 6, Tailwind CSS 4, and a GitHub-driven data pipeline that keeps project content in sync with live repositories, reading the GitHub GraphQL API through `@octokit/graphql` and the `gh` CLI. Project content lives in Astro Content Collections as Markdown processed with gray-matter and remark. OG images are rendered with Satori and resvg, search is a static Pagefind index, and icons come from Lucide. Testing covers accessibility with Playwright and axe-core, alongside Lighthouse CI and html-validate, and the site is hosted on GitHub Pages.",
+    "model": "claude-opus-5-5",
+    "quotedSpans": [
+      "Portfolio site for [eQuill Labs](https://www.equilllabs.com)",
+      "a catalog of open-source projects by Justin Parker spanning LLM infrastructure, semantic NLP, MCP tooling, and the Obsidian ecosystem.",
+      "Built with **Astro 6**, **Tailwind CSS 4**, and a GitHub-driven data pipeline that keeps project content in sync with live repositories.",
+      "Data | GitHub GraphQL API via `@octokit/graphql`, `gh` CLI",
+      "Content | Astro Content Collections, Markdown, gray-matter, remark",
+      "OG Images | Satori (HTML to SVG) + resvg (SVG to PNG)",
+      "Search | Pagefind (static search index)",
+      "Icons | Lucide",
+      "Testing | Playwright + axe-core (a11y), Lighthouse CI, html-validate",
+      "Hosting | GitHub Pages"
+    ],
+    "shortDescription": "Portfolio site for eQuill Labs, a catalog of open-source projects by Justin Parker.",
+    "slug": "equill-labs"
   },
   "fead98a4e32f2d28b2aa10eeaeeacf59bbf7846c2f582290dc565331be61f351": {
     "generatedAt": "2026-06-03T22:35:00.000Z",

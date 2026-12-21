@@ -2,38 +2,35 @@
 id: plan2code
 name: plan2code
 slug: plan2code
-tagline: A spec-driven workflow for AI coding agents.
+tagline: 'Release License Platforms: Windows, macOS, Linux'
 description:
   short: >-
-    A spec-driven workflow for AI coding agents, worked through on a browser
-    dashboard where every step is a card.
+    A spec-driven workflow for AI coding agents, with a browser dashboard where
+    every step is a card and a desktop app.
   long: >-
     Plan2Code is a spec-driven workflow for AI coding agents that you work
     through on a page in your browser. The dashboard lists every step as a card,
     and each step's questions, progress and sign-offs arrive on that same page
-    while the agent does the work. Decisions still land in your repo as plain
-    files: an approved plan becomes phase documents, and the agent builds to
-    them one phase at a time, so the next session, the next agent and the next
-    engineer all start from the same specs. The steps run from an optional
-    Pathfinder through Plan, Document, Implement and Finalize, with cards such
-    as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, Get a PR
-    ready, Write missing tests, Clear out dead code, Changelog and Git always
-    available. The page also carries an Ask tab for quick questions, a private
-    Notebook the agent reads only when you start a workflow from one of its
-    tabs, and a session meter that suggests a fresh session as one grows long.
-    An optional desktop app puts the dashboard and the agent's terminal side by
-    side in one window, and can build a whole spec unattended with the
-    Implementation Loop. The `plan2code` command opens the dashboard directly in
-    Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI,
-    OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be
-    added as a custom agent. The workflow installs as Agent Skills through the
-    skills CLI for every agent it supports, including Cursor, GitHub Copilot,
-    Windsurf and Gemini CLI. Version 3.0.6 is MIT licensed.
+    while the agent does the work. An approved plan becomes phase documents, and
+    the agent builds to them one phase at a time; the specs are plain files in
+    your repo, so the next session, agent and engineer start from the same plan.
+    The steps run from an optional Pathfinder through Plan, Document, Implement
+    and Finalize, alongside cards such as Quick task, Review, Handoff, Codebase
+    X-ray, Diagnose a bug, PR Prep, Write missing tests, Clear out dead code,
+    Update dependencies, Prototype a screen, Changelog and Git. The page also
+    has an Ask tab for quick questions, a private Notebook, a session meter that
+    suggests a fresh session as one grows long, and forty-eight built-in themes,
+    with a Themes card for making your own. A desktop app for Windows, macOS and
+    Linux puts the dashboard and the agent's terminal side by side, and the Loop
+    builds every remaining phase of a spec with one fresh agent per phase. The
+    `plan2code` command opens the dashboard directly in Claude Code, Devin and
+    Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI,
+    Pi and Cursor CLI, and any other agent CLI can be added as a custom agent.
+    Version 3.4.4 is Apache 2.0 licensed.
 banner:
-  src: 'https://raw.githubusercontent.com/jparkerweb/plan2code/main/docs/banner.jpg'
+  src: 'https://img.shields.io/github/v/release/jparkerweb/plan2code'
   alt: plan2code banner
   source: repo
-  style: 'object-fit:contain'
 topics:
   - ai-developer-tools
   - ai-engineering
@@ -45,44 +42,46 @@ theme: utilities
 primaryLanguage: JavaScript
 languages:
   - name: JavaScript
-    percent: 89.26
+    percent: 87.82
   - name: TypeScript
-    percent: 1.64
+    percent: 1.26
   - name: CSS
-    percent: 1.7
+    percent: 1.85
   - name: HTML
-    percent: 1.84
+    percent: 2.05
   - name: Rust
-    percent: 5.58
+    percent: 7.02
+  - name: Go
+    percent: 0
 stars: 1
 links:
   repo: 'https://github.com/jparkerweb/plan2code'
   homepage: 'https://plan2code.jparkerweb.com/'
 featured: true
-sortOrder: 0
+sortOrder: 1
 status: active
-lastCommit: '2026-11-10T22:26:42Z'
+lastCommit: '2026-12-20T21:18:00Z'
 _source:
   repo: 'https://github.com/jparkerweb/plan2code'
   sha: HEAD
-  fetchedAt: '2026-11-11T04:00:07.508Z'
+  fetchedAt: '2026-12-21T21:07:32.083Z'
 ---
-Plan2Code is a spec-driven workflow for AI coding agents that you work through on a page in your browser. The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while the agent does the work. Decisions still land in your repo as plain files: an approved plan becomes phase documents, and the agent builds to them one phase at a time, so the next session, the next agent and the next engineer all start from the same specs. The steps run from an optional Pathfinder through Plan, Document, Implement and Finalize, with cards such as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, Get a PR ready, Write missing tests, Clear out dead code, Changelog and Git always available. The page also carries an Ask tab for quick questions, a private Notebook the agent reads only when you start a workflow from one of its tabs, and a session meter that suggests a fresh session as one grows long. An optional desktop app puts the dashboard and the agent's terminal side by side in one window, and can build a whole spec unattended with the Implementation Loop. The `plan2code` command opens the dashboard directly in Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be added as a custom agent. The workflow installs as Agent Skills through the skills CLI for every agent it supports, including Cursor, GitHub Copilot, Windsurf and Gemini CLI. Version 3.0.6 is MIT licensed.
+Plan2Code is a spec-driven workflow for AI coding agents that you work through on a page in your browser. The dashboard lists every step as a card, and each step's questions, progress and sign-offs arrive on that same page while the agent does the work. An approved plan becomes phase documents, and the agent builds to them one phase at a time; the specs are plain files in your repo, so the next session, agent and engineer start from the same plan. The steps run from an optional Pathfinder through Plan, Document, Implement and Finalize, alongside cards such as Quick task, Review, Handoff, Codebase X-ray, Diagnose a bug, PR Prep, Write missing tests, Clear out dead code, Update dependencies, Prototype a screen, Changelog and Git. The page also has an Ask tab for quick questions, a private Notebook, a session meter that suggests a fresh session as one grows long, and forty-eight built-in themes, with a Themes card for making your own. A desktop app for Windows, macOS and Linux puts the dashboard and the agent's terminal side by side, and the Loop builds every remaining phase of a spec with one fresh agent per phase. The `plan2code` command opens the dashboard directly in Claude Code, Devin and Codex, with starter templates for GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI, and any other agent CLI can be added as a custom agent. Version 3.4.4 is Apache 2.0 licensed.
 
 ## Install and start
 
 ### Before you start
 
-- **Node.js 18 or newer.** Check with `node --version`. No Node? Get it from [nodejs.org](https://nodejs.org/) (the LTS download), or run `winget install OpenJS.NodeJS.LTS` on Windows, `brew install node` on macOS, or use `nvm` on Linux. Then open a new terminal.
+- **Node.js 18 or newer** (22 or newer if you install Claude Code with npm). Check with `node --version`. No Node? Get it from [nodejs.org](https://nodejs.org/) (the LTS download), or run `winget install OpenJS.NodeJS.LTS` on Windows, `brew install node` on macOS, or use `nvm` on Linux. Then open a new terminal.
 - **Git.** Check with `git --version`. The installer is fetched from GitHub with Git, and without it npm stops with `spawn git ENOENT`. No Git? Get it from [git-scm.com](https://git-scm.com/downloads), or run `winget install Git.Git` on Windows, `brew install git` on macOS, or use your package manager on Linux. Then open a new terminal.
 - **Start from your project.** Open your terminal in the project you want to work on (`cd` into it) before you run anything. Plan2Code works on the folder you start it in.
 - **Ways in.** `plan2code` (Claude Code, Devin or Codex), or type `/plan2code` in your agent (`$plan2code` in Codex).
 - **No agent yet?** Install Claude Code, Codex or Devin first, or let the `plan2code` command's setup page walk you through it.
 
-Installation needs network access and runs through the [skills CLI](https://skills.sh). To update, run `plan2code update` (or re-run the install command). To remove everything, run `plan2code uninstall`: it asks first, then asks whether your own data in `~/.plan2code/` (notebooks, handoffs, settings) goes too. `--yes` skips the questions and keeps your data; add `--purge` to delete it.
+Installation needs network access and runs through the [skills CLI](https://skills.sh). The command installs the newest release: `#release` is a branch that moves to each release as it is published, so you never get unfinished work from `main`. To update, run `plan2code update`: it installs the newest release too, prints `Updating <old> -> <new>` (or `Already on <new>` and stops; `plan2code update --force` reinstalls anyway), and `plan2code update --main` takes the newest work on `main` instead. **Go back to a release** with `plan2code update --tag v3.0.2` (any release tag works). To remove everything, run `plan2code uninstall`: it asks first, then asks whether your own data in `~/.plan2code/` (notebooks, handoffs, settings) goes too. `--yes` skips the questions and keeps your data; add `--purge` to delete it.
 
 ```bash
-npx --allow-git=all git+https://github.com/jparkerweb/plan2code.git
+npx --allow-git=all git+https://github.com/jparkerweb/plan2code.git#release
 ```
 
 This fetches the installer to a temp directory, builds the workflow as Agent Skills, delegates
@@ -117,74 +116,15 @@ The installer opens this menu (cloning and running `node install.js`, below, ope
 
 Already inside your agent? Type `/plan2code` instead (`$plan2code` in Codex).
 
-<details>
-<summary>About the plan2code command</summary>
+Run `plan2code` from any project to open the dashboard in Claude Code, Devin or Codex (it asks which when more than one is installed). Flags, permission prompts, the desktop shortcut, other agent CLIs and the setup page for a missing agent are in [.readme/launcher.md](https://github.com/jparkerweb/plan2code/blob/main/.readme/launcher.md).
 
-Install (`I`) adds `plan2code` as a global command (Advanced `A` → `D` adds just the command). Run it from any project and the Plan2Code
-dashboard opens right there, in **Claude Code**, **Devin** or **Codex**. With more than one installed it asks which and
-remembers your pick; `plan2code --cli claude`, `--cli devin` or `--cli codex` skips the question, and `--model <name>`
-chooses the model. It works in cmd, PowerShell, Git Bash, macOS and Linux shells, and needs the
-Claude Code, Devin or Codex CLI on your `PATH`. After you pick the agent it asks whether to turn its
-permission prompts off (Yes by default; `--permission-mode bypassPermissions` in Claude Code, `--permission-mode bypass`
-in Devin, `--dangerously-bypass-approvals-and-sandbox` in Codex, a custom agent's bypass arguments, and no question for a
-custom agent that has none; for Codex the question names its sandbox, which that flag turns off too). It asks on every
-launch and remembers no answer. `plan2code --keep-permissions` keeps the prompts without asking, and
-`plan2code --bypass-permissions` turns them off without asking. With no terminal to ask on (a script or a pipe) the
-prompts stay on unless `--bypass-permissions` is given. The installer then offers a desktop shortcut (answer `y`),
-which opens a folder picker first. Uninstalling (`U`, or `plan2code uninstall` from any terminal) removes both.
-</details>
+### The desktop app
 
-<details>
-<summary>Using another agent CLI, or none yet</summary>
+<img src="https://raw.githubusercontent.com/jparkerweb/plan2code/main/docs/screenshots/app-terminal-dark.webp" alt="The desktop app: the Plan2Code dashboard on the left and the agent's terminal docked on the right.">
 
-Plan2Code runs inside an AI coding agent CLI. With no agent it can run (none of Claude Code,
-Devin or Codex, and no working custom agent),
-`plan2code` opens a setup page in your browser (the web console runs it, so no agent is needed).
-The page lists each agent as **Found**, **Found outside PATH** or **Not found**, with its install
-commands for your system, a Copy button per command and an **Install page** link. Install one and
-press **Check again**: no restart needed. An agent found outside `PATH` gets **Use it from here**,
-which saves where it was found so you never touch `PATH` yourself. Below the list sit five starter
-templates (GitHub Copilot CLI, OpenCode, Gemini CLI, Pi and Cursor CLI) for agents Plan2Code does not ship.
-**Start with this agent** carries the run straight on in the same tab, onto the new agent's
-dashboard. Naming a built-in that is missing with `--cli <name>` opens the same page on that agent
-(a missing custom agent prints its own steps and exits 127). In the
-desktop app a **Set up an agent** button opens the same page in the window and returns to the
-launch card with the found agent picked. Where no page can open, such as over SSH or with no
-display, `plan2code` prints the install commands and install pages and exits with code 127.
+The installer also offers the **Plan2Code desktop app**: one window with the dashboard and your agent's terminal side by side, docked right or bottom. A launch card asks which agent, model and effort to start on, and once it is installed `plan2code` opens the app (`plan2code --classic` keeps the terminal flow). `plan2code update` updates the skills, the command and the app together.
 
-Once an agent is running, to use a different agent CLI, open the web console's **User Preferences → Agents & models** and add it: a name, the
-command, and (optionally) its arguments, the start prompt, arguments for skipping permission prompts, and
-how it takes a model. Custom agents are saved in `~/.plan2code/agents.json` and used by both the
-`plan2code` command (listed after the built-ins; `--cli <id>` picks one) and the desktop app's picker. The
-`/plan2code` start prompt only does something in an agent that loads the installed Plan2Code skills; for
-any other, leave the start prompt blank and start a skill yourself. Details in
-[.readme/web-console.md](https://github.com/jparkerweb/plan2code/blob/main/.readme/web-console.md#agents--models).
-</details>
-
-<details>
-<summary>About the desktop app</summary>
-
-The installer also offers the **Plan2Code desktop app**: one window with the dashboard and your agent's
-terminal side by side, docked right (or bottom) and collapsible. Every console page, not only the
-dashboard, opens inside it. A launch card asks which agent, model and effort to start on, with
-permission checks off as its own tick (on by default, matching the terminal flow; untick it to keep
-the agent's approval prompts). A **New Session** button in the top bar replaces the agent with a fresh
-one on a brief built from the session, and the console's own Session meter points at it when a
-session is getting long. Once it is installed, `plan2code` opens the app instead of running the agent
-in your terminal. `plan2code --classic` keeps the terminal flow, and so does a Linux machine with no
-display (over SSH, say) or any machine over an SSH session. `plan2code update` updates the skills, the
-command and the app together; run it in a terminal outside the app when the bar says **Update
-available**, then reopen the app. The bar also offers **Update skills** when the app and the installed
-skills disagree. `plan2code uninstall` removes all three.
-
-The app can also build a whole spec unattended with the Implementation Loop; see [docs/desktop-app.md](https://github.com/jparkerweb/plan2code/blob/main/docs/desktop-app.md#implementation-loop).
-
-The first release is unsigned, so macOS (**Open Anyway** in System Settings, Privacy & Security) or
-Windows (**More info**, then **Run anyway**) may ask you to allow it once. The app starts the agent
-with its normal approval prompts unless you tick the launch card's permission-checks-off option (the
-plain `plan2code` command above, without the app, asks instead, with prompts off by default too). Details:
-[docs/desktop-app.md](https://github.com/jparkerweb/plan2code/blob/main/docs/desktop-app.md).
-</details>
+The app is not code-signed (signing is not planned for now), so your system may ask you to allow it once. More about the app, a manual download and the Implementation Loop: [docs/desktop-app.md](https://github.com/jparkerweb/plan2code/blob/main/docs/desktop-app.md).
 
 **Supported tools** (the agents the skills CLI can install into): every agent it supports, including Claude Code · Cursor ·
 GitHub Copilot · Windsurf · Codex · Continue · Codeium · Zed · Amp · OpenCode · Devin · Crush · Pi ·
@@ -208,7 +148,7 @@ cd plan2code
 node install.js
 
 # Only if you plan to modify or contribute to Plan2Code itself
-npm install && npx husky
+npm install && npm run setup:hooks
 ```
 </details>
 

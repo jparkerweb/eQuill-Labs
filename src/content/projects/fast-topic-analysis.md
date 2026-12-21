@@ -47,13 +47,13 @@ links:
   repo: 'https://github.com/jparkerweb/fast-topic-analysis'
   homepage: 'https://www.equilllabs.com/projects/fast-topic-analysis'
 featured: false
-sortOrder: 999
+sortOrder: 992
 status: active
 lastCommit: '2026-05-27T18:13:06Z'
 _source:
   repo: 'https://github.com/jparkerweb/fast-topic-analysis'
   sha: HEAD
-  fetchedAt: '2026-11-11T04:00:07.508Z'
+  fetchedAt: '2026-12-21T21:07:32.083Z'
 ---
 A tool for analyzing text against predefined topics using average weight embeddings and cosine similarity. It creates several weighted average embeddings for each topic instead of a single representation, capturing different semantic variations, and groups similar phrases within topics into coherent clusters using agglomerative or HDBSCAN algorithms. Cluster quality is measured via per-cluster cohesion and a global silhouette score, and preset configurations are offered for high precision, balanced, and performance use cases. The project centers on a generator that creates topic embeddings from training data and an interactive demo that analyzes text against them, powered by the embedding-utils library.
 

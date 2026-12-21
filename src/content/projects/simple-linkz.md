@@ -11,15 +11,18 @@ description:
     A self-hosted web app for curating and managing your frequently visited
     links.
   long: >-
-    A self-hosted web application for curating and managing frequently visited
-    links, built with vanilla JavaScript, Node.js, and Tailwind CSS. It offers
-    grid, list, or card layouts, password-hashed authentication with session
-    management, dark/light themes with accent and background color choices,
-    search and filtering, custom colored tags, and drag-and-drop reordering.
-    Links can carry icons from Material Icons, Font Awesome, or custom uploads,
-    with auto-fetched favicons, and the whole collection can be imported and
-    exported as JSON. It is Docker-ready with reverse-proxy BASE_PATH support,
-    PWA install support, rate limiting, and CSRF protection.
+    Simple Linkz is a self-hosted web application for curating and managing
+    frequently visited links, built with vanilla JavaScript, Node.js, and
+    Tailwind CSS. The dashboard offers grid, list, or cards layouts, 20 theme
+    presets plus your own accent and background colors, and adjustable corner
+    radius, font, and link spacing, with changes previewed live. Links can be
+    searched, organized with custom colored tags, and reordered by drag and
+    drop, with icons from Material Icons, Font Awesome, or custom uploads and
+    automatically fetched favicons. Login is password-hashed with session
+    management, backed by rate limiting and CSRF protection. Links, tags, and
+    preferences export to a JSON file and can be imported back. It deploys with
+    Docker or docker-compose, supports serving from subpaths behind a reverse
+    proxy through `BASE_PATH`, and installs as a PWA on mobile devices.
 banner:
   src: 'https://github.com/jparkerweb/simple-linkz/raw/main/.readme/simple-linkz.jpg'
   alt: simple-linkz banner
@@ -40,21 +43,21 @@ languages:
   - name: Dockerfile
     percent: 0.18
   - name: JavaScript
-    percent: 84.78
+    percent: 84.63
   - name: HTML
-    percent: 7.44
+    percent: 7.22
   - name: CSS
-    percent: 7.6
+    percent: 7.97
 stars: 0
 links:
   repo: 'https://github.com/jparkerweb/simple-linkz'
 featured: false
 sortOrder: 1000
 status: active
-lastCommit: '2026-11-06T17:49:29Z'
+lastCommit: '2026-11-11T18:57:53Z'
 _source:
   repo: 'https://github.com/jparkerweb/simple-linkz'
   sha: HEAD
-  fetchedAt: '2026-11-11T04:00:07.508Z'
+  fetchedAt: '2026-12-21T21:07:32.083Z'
 ---
-A self-hosted web application for curating and managing frequently visited links, built with vanilla JavaScript, Node.js, and Tailwind CSS. It offers grid, list, or card layouts, password-hashed authentication with session management, dark/light themes with accent and background color choices, search and filtering, custom colored tags, and drag-and-drop reordering. Links can carry icons from Material Icons, Font Awesome, or custom uploads, with auto-fetched favicons, and the whole collection can be imported and exported as JSON. It is Docker-ready with reverse-proxy BASE_PATH support, PWA install support, rate limiting, and CSRF protection.
+Simple Linkz is a self-hosted web application for curating and managing frequently visited links, built with vanilla JavaScript, Node.js, and Tailwind CSS. The dashboard offers grid, list, or cards layouts, 20 theme presets plus your own accent and background colors, and adjustable corner radius, font, and link spacing, with changes previewed live. Links can be searched, organized with custom colored tags, and reordered by drag and drop, with icons from Material Icons, Font Awesome, or custom uploads and automatically fetched favicons. Login is password-hashed with session management, backed by rate limiting and CSRF protection. Links, tags, and preferences export to a JSON file and can be imported back. It deploys with Docker or docker-compose, supports serving from subpaths behind a reverse proxy through `BASE_PATH`, and installs as a PWA on mobile devices.

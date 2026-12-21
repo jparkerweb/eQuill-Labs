@@ -1,16 +1,17 @@
 {
   "featured": [
+    "highwater",
     "plan2code",
     "ai-assist-skills",
     "semantic-chunking",
     "embedding-utils",
-    "shrinkray",
     "mcp-sqlite",
-    "pixel-banner",
+    "shrinkray",
     "llm-distillery"
   ],
   "pinned": [],
   "hidden": [
+    "dmail",
     "kdm-cards",
     "card-generator-sob",
     "clover-quilt-designer",

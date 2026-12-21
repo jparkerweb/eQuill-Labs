@@ -47,20 +47,20 @@ theme: obsidian
 primaryLanguage: JavaScript
 languages:
   - name: CSS
-    percent: 1.77
+    percent: 1.87
   - name: JavaScript
-    percent: 98.23
-stars: 210
+    percent: 98.13
+stars: 213
 links:
   repo: 'https://github.com/jparkerweb/pixel-banner'
   homepage: 'https://www.equilllabs.com/projects/pixel-banner.html'
-featured: true
-sortOrder: 6
+featured: false
+sortOrder: 787
 status: active
-lastCommit: '2026-11-05T00:59:28Z'
+lastCommit: '2026-12-13T19:46:25Z'
 _source:
   repo: 'https://github.com/jparkerweb/pixel-banner'
   sha: HEAD
-  fetchedAt: '2026-11-11T04:00:07.508Z'
+  fetchedAt: '2026-12-21T21:07:32.083Z'
 ---
 An Obsidian plugin that adds customizable banner images to notes. It can generate banners with AI, browse the Pixel Banner Plus Collection of images and videos, or fetch images by keyword from Pexels, Pixabay, Flickr, and Unsplash, and it also supports local vault images, external `file:///` references, direct URLs, and MP4/MOV video banners. All banner aspects are controlled through Obsidian's note properties, with control over position, transparency, border radius, animation, display mode, and banner icons; a note can also carry just an icon, shown as a compact header. Notes exported with Obsidian's Export to PDF keep their banner at the top of the first page. Workflow features include a visual banner selection modal, command-palette and hotkey integration, quick action icons, and folder-specific default settings. The plugin collects no analytics and contacts outside services only when you set them up.
